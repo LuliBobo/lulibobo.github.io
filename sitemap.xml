@@ -349,4 +349,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://borisdracka.com/sk/blog/post-19" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://borisdracka.com/blog/post-19" />
   </url>
+  <url>
+    <loc>https://borisdracka.com/blog/post-20</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borisdracka.com/blog/post-20" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://borisdracka.com/sk/blog/post-20" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://borisdracka.com/blog/post-20" />
+  </url>
+  <url>
+    <loc>https://borisdracka.com/sk/blog/post-20</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borisdracka.com/blog/post-20" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://borisdracka.com/sk/blog/post-20" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://borisdracka.com/blog/post-20" />
+  </url>
 </urlset>
