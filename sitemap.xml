@@ -361,4 +361,28 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://borisdracka.com/sk/blog/post-20" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://borisdracka.com/blog/post-20" />
   </url>
+  <url>
+    <loc>https://borisdracka.com/blog/post-21</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borisdracka.com/blog/post-21" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://borisdracka.com/sk/blog/post-21" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://borisdracka.com/blog/post-21" />
+  </url>
+  <url>
+    <loc>https://borisdracka.com/sk/blog/post-21</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borisdracka.com/blog/post-21" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://borisdracka.com/sk/blog/post-21" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://borisdracka.com/blog/post-21" />
+  </url>
+  <url>
+    <loc>https://borisdracka.com/blog/post-21-demo</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borisdracka.com/blog/post-21-demo" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://borisdracka.com/sk/blog/post-21-demo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://borisdracka.com/blog/post-21-demo" />
+  </url>
+  <url>
+    <loc>https://borisdracka.com/sk/blog/post-21-demo</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://borisdracka.com/blog/post-21-demo" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://borisdracka.com/sk/blog/post-21-demo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://borisdracka.com/blog/post-21-demo" />
+  </url>
 </urlset>

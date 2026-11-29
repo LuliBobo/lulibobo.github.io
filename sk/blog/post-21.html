@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="https://borisdracka.com/favicon.ico" />
+<link rel="icon" type="image/png" sizes="32x32" href="https://borisdracka.com/favicon-32x32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="https://borisdracka.com/favicon-16x16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="https://borisdracka.com/apple-touch-icon.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="https://borisdracka.com/icon-192.png" />
+<title>Správna každý mesiac. Za rok nie. | CFO Unfiltered</title>
+<meta name="description" content="Príspevok #21 z 50 v sérii The CFO & AI Series: prečo opakovaná faktúra, ktorá prejde všetkými kontrolami, môže dať dokopy cenu, o ktorej nikto nerozhodol, a službu, ktorú nikto nepoužíva, a čo musí obsahovať kontrola opakovaných faktúr.">
+<link rel="canonical" href="https://borisdracka.com/sk/blog/post-21">
+<link rel="alternate" hreflang="en" href="https://borisdracka.com/blog/post-21">
+<link rel="alternate" hreflang="sk" href="https://borisdracka.com/sk/blog/post-21">
+<link rel="alternate" hreflang="x-default" href="https://borisdracka.com/blog/post-21">
+
+<meta property="og:title" content="Správna každý mesiac. Za rok nie.">
+<meta property="og:description" content="Prečo opakovaná faktúra, ktorá prejde všetkými kontrolami, môže dať dokopy cenu, o ktorej nikto nerozhodol, a službu, ktorú nikto nepoužíva, a čo musí obsahovať kontrola opakovaných faktúr.">
+<meta property="og:image" content="https://borisdracka.com/og/post-21.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://borisdracka.com/sk/blog/post-21">
+<meta property="og:type" content="article">
+<meta property="article:author" content="Boris Dračka">
+<meta property="article:published_time" content="2026-11-29T09:00:00+01:00">
+<meta property="article:section" content="Finance">
+<meta property="article:tag" content="Opakované faktúry">
+<meta property="article:tag" content="Posun ceny">
+<meta property="article:tag" content="Nepoužívané služby">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BorisDracka">
+<meta name="twitter:image" content="https://borisdracka.com/og/post-21.png">
+
+<link rel="stylesheet" href="/fonts/plex.css">
+
+<style>
+:root {
+--orange: #C21F2F;
+--orange-d: #9A1824;
+--dark: #1A1714;
+--mid: #4E483F;
+--light: #F3F0E7;
+--white: #FBF9F3;
+--border: #DCD5C7;
+--gray: #999999;
+--gray-on-dark: #AAAAAA;
+--gray-light-on-dark: #BBBBBB;
+--nav-bg: rgba(255,255,255,0.96);
+}
+* { box-sizing: border-box; }
+body {
+margin: 0;
+background: var(--white);
+color: var(--dark);
+font-family: 'IBM Plex Sans', sans-serif;
+line-height: 1.6;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--orange); }
+
+/* Site header */
+.site-header {
+height: 56px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 24px;
+position: sticky;
+top: 0;
+background: var(--nav-bg);
+backdrop-filter: blur(8px);
+border-bottom: 1px solid #eee;
+z-index: 100;
+}
+.site-header .logo {
+font-size: 15px;
+font-weight: 700;
+color: #1A1714;
+text-decoration: none;
+letter-spacing: -0.02em;
+}
+.site-header nav a {
+font-size: 13px;
+color: #666;
+text-decoration: none;
+margin-left: 20px;
+}
+.site-header nav a:hover { color: var(--dark); }
+.site-header nav a.lang-active { color: var(--orange); font-weight: 700; }
+@media (max-width: 600px) {
+.site-header nav { gap: 14px; } .site-header nav a[href*="x.com"] { display: none; } .site-header .btn-subscribe { padding: 7px 12px; font-size: 12px; } .site-header .logo { font-size: 13px; }
+}
+
+/* Hero */
+.hero {
+background: var(--dark);
+padding: 56px 24px 48px;
+}
+.hero-inner { max-width: 720px; margin: 0 auto; }
+.kicker {
+font-size: 0.8rem;
+font-weight: 700;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+color: var(--orange);
+margin-bottom: 16px;
+}
+.hero h1 {
+color: white;
+font-size: clamp(26px, 5vw, 46px);
+font-weight: 900;
+line-height: 1.15;
+letter-spacing: -1.5px;
+margin: 0 0 14px;
+}
+.hero-subtitle {
+color: var(--gray-light-on-dark);
+font-size: 1.05rem;
+line-height: 1.6;
+margin: 0 0 22px;
+max-width: 620px;
+}
+.hero-meta {
+font-size: 13px;
+color: var(--gray-on-dark);
+margin-bottom: 16px;
+}
+.series-label {
+display: inline-block;
+background: var(--orange);
+color: white;
+font-size: 12px;
+font-weight: 700;
+border-radius: 4px;
+padding: 3px 10px;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+
+/* Article */
+.article {
+max-width: 720px;
+margin: 0 auto;
+padding: 52px 24px 80px;
+}
+.article p {
+font-size: 18px;
+line-height: 1.75;
+margin: 0 0 24px;
+color: var(--dark);
+}
+.article p.lead {
+font-size: 21px;
+font-weight: 400;
+line-height: 1.6;
+}
+.article p.disclaimer {
+font-size: 14px;
+font-style: italic;
+color: var(--mid);
+border-left: 3px solid var(--border);
+padding: 4px 0 4px 16px;
+margin: 0 0 32px;
+}
+.article h2 {
+font-size: 22px;
+font-weight: 700;
+letter-spacing: -0.5px;
+color: var(--dark);
+margin: 44px 0 18px;
+}
+
+/* Pullquote */
+.pullquote {
+border-left: 4px solid #C21F2F;
+background: #F3F0E7;
+border-radius: 0 8px 8px 0;
+padding: 20px 24px;
+margin: 32px 0;
+}
+.pullquote p {
+font-size: 20px;
+font-style: italic;
+color: #333;
+line-height: 1.6;
+margin: 0;
+}
+
+/* Stat box */
+.stat-box {
+background: #1A1714;
+border-radius: 14px;
+padding: 28px 32px;
+margin: 32px 0 40px;
+display: flex;
+gap: 28px;
+flex-wrap: wrap;
+justify-content: space-around;
+}
+.stat-box .stat { text-align: center; flex: 1 1 160px; }
+.stat-box .num {
+font-size: 32px;
+font-weight: 900;
+color: #C21F2F;
+line-height: 1;
+}
+.stat-box .label {
+font-size: 12px;
+letter-spacing: 0.5px;
+color: #aaa;
+margin-top: 8px;
+}
+
+/* Gap table */
+.gap-table {
+width: 100%;
+border-collapse: collapse;
+margin: 8px 0 36px;
+font-size: 15px;
+}
+.gap-table th {
+text-align: left;
+padding: 10px 14px;
+background: var(--light);
+color: var(--dark);
+font-weight: 700;
+font-size: 12px;
+text-transform: uppercase;
+letter-spacing: 0.06em;
+border-bottom: 2px solid var(--border);
+}
+.gap-table td {
+padding: 14px;
+border-bottom: 1px solid var(--border);
+vertical-align: top;
+color: var(--mid);
+line-height: 1.55;
+}
+.gap-table td.num-cell { color: var(--dark); font-weight: 600; white-space: nowrap; }
+
+/* GitHub / demo teaser section */
+.github-section {
+background: var(--light);
+border: 1px solid var(--border);
+border-radius: 14px;
+padding: 32px 32px;
+margin: 40px 0;
+}
+.github-section h3 { font-size: 18px; font-weight: 800; color: var(--dark); margin: 0 0 10px; }
+.github-section p { font-size: 15px; color: var(--mid); margin: 0 0 20px; }
+.btn-primary {
+background: var(--orange);
+color: white;
+padding: 14px 28px;
+border-radius: 8px;
+font-weight: 700;
+font-size: 0.95rem;
+border: none;
+text-decoration: none;
+display: inline-block;
+cursor: pointer;
+}
+.btn-primary:hover { background: var(--orange-d); }
+.btn-secondary {
+background: transparent;
+color: var(--dark);
+border: 2px solid var(--border);
+padding: 12px 26px;
+border-radius: 8px;
+font-weight: 600;
+font-size: 0.95rem;
+text-decoration: none;
+display: inline-block;
+margin-left: 10px;
+}
+.btn-secondary:hover { border-color: var(--dark); }
+.cta-note { font-size: 0.78rem; color: #999; margin-top: 14px; }
+
+/* Follow the series */
+.followup {
+margin: 48px 0 8px;
+padding-top: 24px;
+border-top: 1px solid var(--border);
+}
+.followup h4 {
+font-size: 12px;
+font-weight: 700;
+text-transform: uppercase;
+letter-spacing: 0.1em;
+color: var(--gray);
+margin: 0 0 10px;
+}
+.followup p { margin: 0; }
+
+/* CTA box */
+.cta-box {
+background: #1A1714;
+border-radius: 14px;
+padding: 40px 36px;
+text-align: center;
+margin-top: 40px;
+}
+.cta-box h3 { font-size: 20px; font-weight: 700; color: white; margin: 0 0 22px; line-height: 1.4; }
+.cta-box p { font-size: 16px; color: #bbb; margin: 0 0 22px; }
+
+/* Footer */
+footer {
+background: var(--dark);
+padding: 28px 48px;
+display: flex;
+align-items: flex-start;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 12px;
+border-top: 1px solid #222;
+}
+.footer-brand { font-size: 0.9rem; font-weight: 700; color: white; margin-bottom: 4px; }
+.footer-copy { font-size: 0.8rem; color: #999; }
+.footer-nav a { font-size: 0.8rem; color: #999; text-decoration: none; margin-left: 16px; }
+.footer-nav a:first-child { margin-left: 0; }
+.footer-nav a:hover { color: white; }
+
+/* Responsive */
+@media (max-width: 900px) {
+.hero { padding: 40px 32px 48px; }
+}
+@media (max-width: 600px) {
+.site-header { padding: 16px 20px; height: auto; }
+.hero { padding: 32px 20px; }
+.article { padding: 36px 16px 60px; }
+.article p { font-size: 17px; }
+.stat-box { padding: 24px 20px; gap: 20px; }
+.github-section { padding: 24px 20px; }
+.btn-secondary { margin-left: 0; margin-top: 10px; }
+footer { padding: 24px 20px; flex-direction: column; }
+.footer-nav { display: flex; flex-direction: column; gap: 6px; }
+.footer-nav a { margin-left: 0; }
+}
+
+/* Red Pen Ledger typography accents */
+h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
+.kicker, .series-label, .label, .tag, .hero-tag, .p-tag, .demo-badge, .as-name, .repo-name { font-family: 'IBM Plex Mono', 'SF Mono', monospace; }
+</style>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "BlogPosting",
+"@id": "https://borisdracka.com/sk/blog/post-21#article",
+"headline": "Správna každý mesiac. Za rok nie.",
+"description": "Prečo opakovaná faktúra, ktorá prejde všetkými kontrolami, môže dať dokopy cenu, o ktorej nikto nerozhodol, a službu, ktorú nikto nepoužíva, a čo musí obsahovať kontrola opakovaných faktúr.",
+"image": "https://borisdracka.com/og/post-21.png",
+"url": "https://borisdracka.com/sk/blog/post-21",
+"datePublished": "2026-11-29T09:00:00+01:00",
+"dateModified": "2026-11-29T09:00:00+01:00",
+"author": { "@type": "Person", "name": "Boris Dračka", "url": "https://borisdracka.com/" },
+"publisher": { "@type": "Person", "name": "Boris Dračka", "url": "https://borisdracka.com/" },
+"inLanguage": "sk",
+"articleSection": "Finance",
+"position": 21,
+"isPartOf": { "@type": "CreativeWorkSeries", "@id": "https://borisdracka.com/sk/blog#series", "name": "The CFO & AI Series", "url": "https://borisdracka.com/sk/blog" },
+"mainEntityOfPage": { "@type": "WebPage", "@id": "https://borisdracka.com/sk/blog/post-21" }
+}
+</script>
+<link rel="stylesheet" href="/a11y-targets.css">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+</head>
+<body>
+
+<header class="site-header">
+<a class="logo" href="https://borisdracka.com/sk/">CFO Unfiltered</a>
+<nav>
+<a href="https://borisdracka.com/sk/blog/">Blog</a>
+<a href="https://x.com/BorisDracka" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;"><svg viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor;"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.259 5.63L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>@BorisDracka</a>
+<a href="https://borisdracka.beehiiv.com/subscribe">Odoberať</a>
+<a data-lang href="https://borisdracka.com/blog/post-21">EN</a>/<a data-lang href="https://borisdracka.com/sk/blog/post-21" class="lang-active">SK</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-inner">
+<div class="kicker">Opakované faktúry · Posun ceny · Nepoužívané služby</div>
+<h1>Správna každý mesiac. Za rok nie.</h1>
+<p class="hero-subtitle">Príspevok #20 povedal, že nájom je legitímna opakovaná faktúra. Tento je o opakovanej faktúre, ktorá je správna každý mesiac a aj tak dá dokopy niečo, o čom nikto nerozhodol: cenu, ktorá pomaly rastie, a službu, ktorú nikto nepoužíva.</p>
+<div class="hero-meta">Boris Dračka · november 2026 · 7 min čítania</div>
+<span class="series-label">Príspevok #21 z 50 — The CFO & AI Series</span>
+</div>
+</section>
+
+<article class="article">
+
+<p class="disclaimer">Príklady a architektúry v tejto sérii vznikajú ako moje osobné vzdelávacie a nekomerčné experimenty; nejde o ponuku IT alebo poradenských služieb.</p>
+
+<p class="lead">Cena, ktorá rastie o tri percentá naraz, nikdy nemá zlý mesiac. Príspevok #20 povedal, že nájom je legitímna opakovaná faktúra. Tento je o opakovanej faktúre, ktorá je správna každý mesiac a aj tak dá dokopy niečo, o čom nikto nerozhodol.</p>
+
+<p>Prípad nižšie je kompozit. Firma, dodávateľ, služba, sumy aj mesiace sú vymyslené a len ilustratívne. Nepopisujú skutočnú firmu, zmluvu ani dodávateľa.</p>
+
+<h2>Desať správnych faktúr, žiadne upozornenie</h2>
+
+<div class="stat-box">
+<div class="stat"><div class="num">10</div><div class="label">Mesačné faktúry v ilustrácii</div></div>
+<div class="stat"><div class="num">0</div><div class="label">Upozornenia, lebo každý krok je pod 5 %</div></div>
+<div class="stat"><div class="num">9,3 %</div><div class="label">Celkový nárast od januára</div></div>
+</div>
+
+<p>Dodávateľ fakturuje upratovaciu službu každý mesiac. Každá faktúra má správneho dodávateľa, správny účet a sumu blízku minulému mesiacu. Cena stúpne v apríli, v júli a v októbri vždy o približne 3 % a každý krok má vlastné vysvetlenie. Faktúry medzi tým opakujú sumu pred sebou.</p>
+
+<table class="gap-table">
+<tr><th>Mesiac</th><th>Faktúra</th><th>Voči minulej faktúre</th><th>Voči januáru</th></tr>
+<tr><td>Január</td><td class="num-cell">1 000</td><td></td><td></td></tr>
+<tr><td>Apríl</td><td class="num-cell">1 030</td><td class="num-cell">+3,0 %</td><td class="num-cell">+3,0 %</td></tr>
+<tr><td>Júl</td><td class="num-cell">1 061</td><td class="num-cell">+3,0 %</td><td class="num-cell">+6,1 %</td></tr>
+<tr><td>Október</td><td class="num-cell">1 093</td><td class="num-cell">+3,0 %</td><td class="num-cell">+9,3 %</td></tr>
+</table>
+
+<p>Pri upozornení na 5 % na jeden krok (ilustratívny prah) sa nikdy nič nespustí. Celok je takmer dvojnásobok a nikto neporovnáva október s januárom.</p>
+
+<div class="obl" role="group" aria-label="Motion graphic">
+<div class="window">
+    <div class="head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="title">opakovana_seria — ilustratívna kompozícia</span><button class="pause" id="obl-pause" type="button" aria-pressed="false">Pauza</button></div>
+
+    <div class="counters">
+      <div class="counter"><div class="n" id="obl-nI">—</div><div class="l">Skontrolované faktúry</div></div>
+      <div class="counter" id="obl-cE"><div class="n" id="obl-nE">—</div><div class="l">Upozornenia</div></div>
+      <div class="counter" id="obl-cF"><div class="n" id="obl-nF">—</div><div class="l">Od januára</div></div>
+    </div>
+
+    <div class="stage" id="obl-stage" role="img" aria-label="Štyri ilustratívne faktúry opakovanej služby v januári, apríli, júli a októbri: 1 000, 1 030, 1 061 a 1 093. Každá je približne o tri percentá nad predchádzajúcou, takže kontrola kroku na päť percent sa nikdy nespustí. Voči januáru sú tie isté faktúry plus 3, plus 6,1 a plus 9,3 percenta. V poslednej scéne je séria označená s dôvodom, pomenovaným vlastníkom a ročnou otázkou, či sa služba ešte používa."></div>
+
+    <div class="caption" aria-live="polite">
+      <div class="scene" id="obl-scene"></div>
+      <div class="line" id="obl-line"></div>
+    </div>
+  </div>
+
+  <div class="legend" aria-hidden="true">
+    <span><i class="sw ok"></i>V rámci prahu kroku</span>
+    <span><i class="sw gap"></i>Nad referenciou</span>
+  </div>
+  <p class="note">Ilustratívna kompozícia k Príspevku #21. Dodávateľ, služba, sumy a mesiace sú vymyslené a nepopisujú konkrétnu spoločnosť, zmluvu ani dodávateľa.</p>
+</div>
+<style>
+.obl{
+    --muted: #4E483F; --line: #DCD5C7;
+  --card: #1A1714; --card-head: #111111; --card-line: #2a2a2a;
+  --ink: #dddddd; --ink-dim: #8a8a8a;
+  --accent: #C21F2F; --accent-on-dark: #ff7a7a; --good: #7fd99a;
+  --f-serif: 'IBM Plex Serif', Georgia, serif;
+  --f-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --f-mono: 'IBM Plex Mono', 'SF Mono', monospace;
+}
+.obl .window{ background: var(--card); border-radius: 14px; overflow: hidden; border: 1px solid var(--card-line); }
+.obl .head{ background: var(--card-head); padding: 12px 16px; display: flex; align-items: center; gap: 8px; font: 500 12px var(--f-mono); color: #888; }
+.obl .dot{ width: 9px; height: 9px; border-radius: 50%; background: #444; flex: 0 0 auto; }
+.obl .head .title{ min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.obl .pause{ margin-left: auto; background: none; border: 1px solid #333; color: #999; font: 600 10px var(--f-mono); letter-spacing: .04em; text-transform: uppercase; padding: 5px 10px; border-radius: 5px; cursor: pointer; }
+.obl .pause:hover{ color: #fff; border-color: #555; }
+.obl .pause:focus-visible{ outline: 2px solid var(--accent-on-dark); outline-offset: 2px; }
+.obl .counters{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-bottom: 1px solid var(--card-line); }
+.obl .counter{ padding: 14px 16px; border-right: 1px solid var(--card-line); min-width: 0; }
+.obl .counter:last-child{ border-right: 0; }
+.obl .counter .n{ font: 700 24px/1 var(--f-mono); color: #fff; font-variant-numeric: tabular-nums; transition: color .3s; white-space: nowrap; }
+.obl .counter .l{ font-size: 11.5px; color: var(--ink-dim); margin-top: 7px; line-height: 1.35; }
+.obl .counter.good .n{ color: var(--good); }
+.obl .counter.bad .n{ color: var(--accent-on-dark); }
+.obl .caption{ border-top: 1px solid var(--card-line); padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; min-height: 86px; }
+.obl .scene{ font: 600 11px var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--accent-on-dark); }
+.obl .line{ font-size: 15px; line-height: 1.5; color: var(--ink); text-wrap: pretty; }
+.obl .legend{ display: flex; flex-wrap: wrap; gap: 6px 16px; font: 500 12px var(--f-mono); color: var(--muted); }
+.obl .legend span{ display: inline-flex; align-items: center; gap: 7px; }
+.obl .sw{ width: 12px; height: 12px; border-radius: 3px; flex: 0 0 auto; border: 1.5px solid; }
+.obl .note{ font-size: 12.5px; line-height: 1.5; color: var(--muted); border-left: 3px solid var(--line); padding: 2px 0 2px 12px; }
+.obl{display:flex;flex-direction:column;gap:14px;margin:8px 0 36px;font-family:var(--f-sans)}
+
+.obl .stage{ position: relative; height: 196px; margin: 8px 16px 6px; }
+.obl .st{ position: absolute; top: 58px; height: 52px; width: 16.5%; border-radius: 6px; border: 1.5px solid #444; background: rgba(255,255,255,.04); display: flex; align-items: center; justify-content: center; text-align: center; font: 600 11px/1.15 var(--f-mono); color: #bbb; transition: border-color .35s, background .35s, color .35s; }
+.obl .st.done{ border-color: rgba(127,217,154,.75); background: rgba(127,217,154,.14); color: #d7f5e0; }
+.obl .st.wait{ border-color: rgba(255,122,122,.9); background: rgba(194,31,47,.28); color: #ffd0d0; }
+.obl .st.skip{ border-style: dashed; color: #777; }
+.obl .arrow{ position: absolute; top: 84px; height: 0; border-top: 1.5px solid #444; }
+.obl .tok{ position: absolute; top: 14px; width: 34px; height: 24px; margin-left: -17px; border-radius: 4px; background: #f4efe3; color: #1A1714; font: 700 11px/24px var(--f-mono); text-align: center; transition: left .8s ease-in-out, background .3s; }
+.obl .tok.bad{ background: #ff9a9a; }
+.obl .tag{ position: absolute; font: 600 10px/1.2 var(--f-mono); color: var(--ink-dim); text-align: center; opacity: 0; transition: opacity .35s; white-space: nowrap; }
+.obl .tag.in{ opacity: 1; }
+.obl .tag.red{ color: var(--accent-on-dark); }
+.obl .chip{ position: absolute; font: 600 10px/18px var(--f-mono); color: var(--good); border: 1px solid rgba(127,217,154,.6); border-radius: 9px; padding: 0 8px; white-space: nowrap; opacity: 0; transition: opacity .35s; }
+.obl .chip.in{ opacity: 1; }
+.obl .sw.ok{ background: rgba(90,180,120,.35); border-color: #4a9a66; }
+.obl .sw.gap{ background: rgba(194,31,47,.3); border-color: #c8454f; }
+@media (max-width: 560px){.obl .stage{ margin-inline: 6px; }.obl .counter{ padding: 12px 8px; }.obl .counter .n{ font-size: 17px; }.obl .counter .l{ font-size: 10.5px; }.obl .st{ font-size: 8px; }.obl .tag, .obl .chip{ font-size: 8px; }.obl .chip{ padding: 0 5px; }.obl .tok{ width: 28px; margin-left: -14px; font-size: 9px; }}
+@media (prefers-reduced-motion: reduce){.obl .st, .obl .tag, .obl .chip, .obl .tok{ transition: none !important; }}
+
+.obl .tw{ position: absolute; top: 4px; left: 0; right: 0; display: grid; grid-template-columns: 27% 25% 25% 23%; font: 600 11px/22px var(--f-mono); color: #ccc; }
+.obl .tw > div{ padding: 0 6px; border-bottom: 1px solid #2a2a2a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.obl .tw .h{ color: var(--ink-dim); text-transform: uppercase; letter-spacing: .05em; font-size: 10px; }
+.obl .tw .v{ opacity: 0; transition: opacity .3s, color .3s; }
+.obl .tw .v.in{ opacity: 1; }
+.obl .tw .m.ok{ color: var(--good); }
+.obl .tw .m.no{ color: var(--accent-on-dark); }
+.obl .tw .m.skip{ color: #777; }
+.obl .verdict{ position: absolute; left: 6px; top: 148px; font: 600 11px/1.2 var(--f-mono); opacity: 0; transition: opacity .3s; white-space: nowrap; }
+.obl .verdict.in{ opacity: 1; }
+.obl .verdict.red{ color: var(--accent-on-dark); }
+.obl .verdict.grn{ color: var(--good); }
+.obl .vchip{ position: absolute; left: 6px; top: 170px; font: 600 10px/18px var(--f-mono); color: var(--good); border: 1px solid rgba(127,217,154,.6); border-radius: 9px; padding: 0 8px; opacity: 0; transition: opacity .3s; white-space: nowrap; }
+.obl .vchip.in{ opacity: 1; }
+@media (max-width: 560px){.obl .tw{ font-size: 8.5px; line-height: 20px; }.obl .tw .h{ font-size: 8px; }.obl .tw > div{ padding: 0 3px; }.obl .verdict{ font-size: 8.5px; top: 134px; }.obl .vchip{ font-size: 8px; top: 156px; }}
+@media (prefers-reduced-motion: reduce){.obl .tw .v, .obl .verdict, .obl .vchip{ transition: none !important; }}
+
+.obl .verdict{ top: 124px; }
+.obl .vchip{ top: 150px; }
+@media (max-width: 560px){.obl .verdict{ top: 114px; }.obl .vchip{ top: 138px; }.obl .vchip:nth-of-type(2){ }}
+</style>
+<script>
+(function () {
+  var stage = document.getElementById('obl-stage');
+  var nI = document.getElementById('obl-nI'), nE = document.getElementById('obl-nE'), nF = document.getElementById('obl-nF');
+  var cE = document.getElementById('obl-cE'), cF = document.getElementById('obl-cF');
+  var sceneEl = document.getElementById('obl-scene'), lineEl = document.getElementById('obl-line'), pauseBtn = document.getElementById('obl-pause');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var T = {"head": ["Mesiac", "Faktúra", "Voči minulej", "Voči januáru"], "rows": [["Jan", "1 000", "", ""], ["Apr", "1 030", "+3,0 %", "+3,0 %"], ["Júl", "1 061", "+3,0 %", "+6,1 %"], ["Okt", "1 093", "+3,0 %", "+9,3 %"]], "m1": "Každý krok pod 5 %: bez upozornenia", "m2": "Voči minulej: 0 upozornení. Voči januáru: +9,3 %", "m3": "Označená: +9,3 % od januára", "chip1": "Určený vlastník", "chip2": "Raz ročne: ešte používate?", "redfrom": 2, "scenes": [["1 · Každá faktúra sedí s minulou", "Každý krok je približne tri percentá, pod kontrolou kroku na päť percent. Nič sa nespustí."], ["2 · Rovnaké čísla voči januáru", "Voči tomu, kde to začalo, sa kroky sčítajú: plus 3, plus 6,1, plus 9,3 percenta."], ["3 · Referencia a vlastník", "Séria je označená s dôvodom. Pomenovaného vlastníka sa raz ročne pýtame, či službu ešte používa, a rozhoduje človek."]], "pause": "Pauza", "play": "Spustiť"};
+  var tw = document.createElement('div'); tw.className = 'tw'; stage.appendChild(tw);
+  var C = [[], [], [], []];
+  T.head.forEach(function (h) { var d = document.createElement('div'); d.className = 'h'; d.textContent = h; tw.appendChild(d); });
+  T.rows.forEach(function (r) { for (var k = 0; k < 4; k++) { var d = document.createElement('div'); d.className = 'v' + (k === 3 ? ' m' : ''); d.textContent = r[k]; tw.appendChild(d); C[k].push(d); } });
+  var vd = document.createElement('div'); vd.className = 'verdict'; stage.appendChild(vd);
+  var chips = [T.chip1, T.chip2].map(function (t, i) { var c = document.createElement('div'); c.className = 'vchip'; c.textContent = t; stage.appendChild(c); return c; });
+  chips[0].style.left = '6px'; chips[1].style.left = '150px';
+
+  var timers = [];
+  function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
+  function cancel() { timers.forEach(clearTimeout); timers = []; }
+  function show(e) { e.classList.add('in'); }
+  function reset() { [].concat(C[0], C[1], C[2], C[3]).forEach(function (e) { e.className = e.className.replace(/ ?in\b/, '').replace(/ ?(ok|no|skip)\b/g, ''); }); vd.className = 'verdict'; chips.forEach(function (c) { c.className = 'vchip'; }); cE.classList.remove('bad', 'good'); cF.classList.remove('bad'); nI.textContent = '0'; nE.textContent = '0'; nF.textContent = '—'; }
+  function setScene(i) { sceneEl.textContent = T.scenes[i][0]; lineEl.textContent = T.scenes[i][1]; }
+  function say(t, cls) { vd.textContent = t; vd.className = 'verdict in ' + cls; }
+  function firstCols() { [0, 1, 2].forEach(function (k) { C[k].forEach(show); }); nI.textContent = '4'; }
+  function vsStart(i, instant) { var e = C[3][i]; if (!e.textContent) return; e.className = 'v m in ' + (i >= T.redfrom ? 'no' : 'skip'); }
+
+  function sceneOne() {
+    cancel(); reset(); setScene(0);
+    for (var i = 0; i < 4; i++) [0, 1, 2].forEach(function (k, kk) { (function (i, k) { later(function () { show(C[k][i]); nI.textContent = String(i + 1); }, 300 + i * 450 + k * 60); })(i, k); });
+    later(function () { say(T.m1, 'grn'); }, 2700);
+  }
+  function sceneTwo() {
+    cancel(); reset(); setScene(1); firstCols(); say(T.m1, 'grn');
+    for (var i = 1; i < 4; i++) (function (i) { later(function () { vsStart(i); }, 500 + i * 600); })(i);
+    later(function () { nF.textContent = T.rows[3][3]; cF.classList.add('bad'); }, 2500);
+    later(function () { say(T.m2, 'red'); }, 3000);
+  }
+  function sceneThree() {
+    cancel(); reset(); setScene(2); firstCols(); for (var i = 1; i < 4; i++) vsStart(i); nF.textContent = T.rows[3][3]; cF.classList.add('bad'); say(T.m2, 'red');
+    later(function () { say(T.m3, 'grn'); nE.textContent = '1'; cE.classList.add('good'); }, 700);
+    later(function () { show(chips[0]); }, 2200);
+    later(function () { show(chips[1]); }, 3200);
+  }
+  function finalState() { cancel(); reset(); setScene(2); firstCols(); for (var i = 1; i < 4; i++) vsStart(i); nF.textContent = T.rows[3][3]; cF.classList.add('bad'); say(T.m3, 'grn'); nE.textContent = '1'; cE.classList.add('good'); chips.forEach(show); }
+
+  var idx = 0, running = true, timer = null;
+  var steps = [[sceneOne, 4600], [sceneTwo, 5000], [sceneThree, 6000]];
+  function run() { steps[idx][0](); if (!running) return; timer = setTimeout(function () { idx = (idx + 1) % steps.length; run(); }, steps[idx][1]); }
+  if (reduce) { finalState(); pauseBtn.hidden = true; }
+  else {
+    run();
+    pauseBtn.addEventListener('click', function () {
+      running = !running; pauseBtn.textContent = running ? T.pause : T.play; pauseBtn.setAttribute('aria-pressed', String(!running));
+      if (running) { idx = (idx + 1) % steps.length; run(); } else { clearTimeout(timer); cancel(); }
+    });
+  }
+})();
+</script>
+
+<h2>Porovnávať s tým, kde to začalo, nie s minulým mesiacom</h2>
+
+<p>Porovnanie s predchádzajúcou faktúrou odpovedá na otázku „skočilo to?“. Posun potrebuje inú otázku: „ako ďaleko sme od ceny, s ktorou sme začali?“. Referenciou je prvá faktúra v evidencii alebo cena v zmluve a kontrola s ňou porovnáva každú novú faktúru, takže malé kroky sa sčítajú tam, kde ich človek vidí.</p>
+
+<p>Nárast môže byť úplne legitímny: indexačná doložka, väčší rozsah, nová verzia. Kontrola to vedieť nemôže. Ukáže, kedy sa cena zmenila a o koľko, a človek povie, či to bolo dohodnuté.</p>
+
+<table class="gap-table">
+<tr><th>Ako to vyzerá</th><th>Ako to naozaj je</th></tr>
+<tr>
+<td>Každá faktúra sedí s tou minulou</td>
+<td>Práve preto sa posun nikdy neukáže</td>
+</tr>
+<tr>
+<td>Faktúra je správna</td>
+<td>Správna neznamená potrebná</td>
+</tr>
+<tr>
+<td>Nikto nerozhodol platiť viac</td>
+<td>Nikto nerozhodol ani platiť rovnako</td>
+</tr>
+<tr>
+<td>Prah pri každej faktúre</td>
+<td>Slušný spôsob, ako sa dohodnúť, že 4,9 % nás nezaujíma</td>
+</tr>
+</table>
+
+<h2>Služba, ktorú nikto nepoužíva</h2>
+
+<p>Druhý prípad je ťažší, lebo financie ho z faktúry nevidia. Predplatné sa fakturuje za rovnakú cenu každý mesiac, každý mesiac sa schváli a každý mesiac zaplatí. Či ho ešte niekto používa, vie ten, kto ho používa, a ten faktúru nevidí.</p>
+
+<table class="gap-table">
+<tr><th>Čo ukazuje faktúra</th><th>Čo vie len vlastník služby</th></tr>
+<tr><td>Dodávateľ, mesiac, suma</td><td>Kto službu používa</td></tr>
+<tr><td>Rovnaká cena ako minulý mesiac</td><td>Kedy sa naposledy použila</td></tr>
+<tr><td>Schválená strediskom</td><td>Či ju niečo nahradilo</td></tr>
+</table>
+
+<p>V ilustrácii sa jedno predplatné platí každý mesiac za rovnakú cenu a 569 dní ho nikto nepotvrdil ako používané. Nemá ani pomenovaného vlastníka. Nič z toho nie je na faktúre a nástroj to z faktúry nevyčíta. Jediné, čo kontrola poctivo urobí, je službu vypísať a raz za rok sa vlastníka opýtať: „používate to ešte?“</p>
+
+<p>Platí tu Príspevok #18: služba bez pomenovaného vlastníka je rovnaká medzera ako faktúra bez pomenovaného schvaľovateľa. Platí aj Príspevok #17: vývoj po mesiacoch ukáže posun skôr, než narastie. A Príspevok #16 sa pýtal „v porovnaní s čím?“. Pri opakovanej faktúre odpoveďou nie je ani minulý mesiac, ani história dodávateľa, lebo práve tie sa pohybujú. Je to východisková cena.</p>
+
+<p>Nie som právnik. Či bol nárast dohodnutý a akú výpovednú lehotu treba dodržať, je v zmluve a je to otázka pre vášho právnika, nie pre tento príspevok.</p>
+
+<h2>Čo musí obsahovať kontrola opakovaných faktúr</h2>
+
+<table class="gap-table">
+<tr><th>Prvok</th><th>Prečo na tom záleží</th></tr>
+<tr><td>Referenčná cena (zmluva alebo prvá faktúra), nie len minulý mesiac</td><td>Pomalý posun sa nikdy neukáže medzi dvoma susednými mesiacmi</td></tr>
+<tr><td>Celková zmena voči referencii a vývoj po mesiacoch</td><td>Ukáže súčet, nie len krok</td></tr>
+<tr><td>Upozornenie s dôvodom: kedy sa cena zmenila a o koľko (indexácia, nový rozsah, nevysvetlené)</td><td>Upozornenie bez dôvodu sa nedá posúdiť</td></tr>
+<tr><td>Pomenovaný vlastník každej opakovanej služby, ktorého sa raz za rok pýtame, či ju ešte používa</td><td>Používanie vidí len vlastník</td></tr>
+<tr><td>Zoznam opakovaných faktúr podľa dodávateľa a ročných nákladov</td><td>Najväčšie položky sa kontrolujú prvé</td></tr>
+<tr><td>Rozhoduje človek a kontrola sama nič nezruší ani nespochybní</td><td>Zmluva a výpoveď patria niekomu, koho sa dá spýtať</td></tr>
+</table>
+
+<p>Pripravil som si na to malý skript, ktorý robí presne toto nad vymyslenými faktúrami: prvú faktúru každej série vezme ako referenciu, porovná s ňou posledný mesiac a vypíše služby, ktorých používanie nikto dlho nepotvrdil, aj s dôvodom. Len číta a hlási a nenahrádza kontroly, ktoré vaša organizácia už má. Je v tom istom osobnom, nekomerčnom repozitári ako predchádzajúce demá z tejto série.</p>
+
+<div class="github-section">
+<h3>Existuje na to malý prototyp</h3>
+<p><code>recurring_invoice_agent.py</code> načíta CSV s opakovanými faktúrami a vypíše série, ktorých cena sa posunula od prvej faktúry alebo ktorých službu nikto nepotvrdil ako používanú, aj s dôvodom, nad vzorovými dátami.</p>
+<a class="btn-primary" href="https://borisdracka.com/sk/blog/post-21-demo">Pozrieť si postup</a>
+<a class="btn-secondary" href="https://github.com/LuliBobo/cfo-agents">Zobraziť na GitHub</a>
+</div>
+
+<div class="pullquote">
+<p>Správna faktúra ešte nie je potrebná.</p>
+</div>
+
+<h2>Test, ktorý môžete spraviť tento týždeň</h2>
+
+<p>Vypíšte si opakované faktúry a zoraďte ich podľa ročných nákladov. Pri troch najväčších napíšte cenu na začiatku, cenu teraz a meno človeka, ktorý vie, či sa služba ešte používa. Počet tých, pri ktorých neviete odpovedať, je vaše číslo.</p>
+
+<div class="followup">
+<h4>Sledujte sériu</h4>
+<p>Príspevok #22 sa pozrie na faktúru, ktorá príde bez objednávky: náklad, ktorý nikto neobjednal, nikto nevlastní a ktorý sa aj tak zaplatí, lebo faktúra je správna.</p>
+</div>
+
+<div class="cta-box">
+<h3>Ktorá opakovaná faktúra vo vašej firme je najstaršia a koľko stála tá prvá?</h3>
+<a class="btn-primary" href="https://borisdracka.beehiiv.com/subscribe">Odoberať zadarmo</a>
+<div class="cta-note">Žiadny spam. Jeden príspevok týždenne. Odhlásenie kedykoľvek.</div>
+</div>
+
+</article>
+
+<footer>
+<div>
+<div class="footer-brand">CFO Unfiltered</div>
+<div class="footer-copy">© 2026 Boris Dračka · borisdracka.com · <a href="/privacy">Ochrana súkromia</a></div>
+</div>
+<div class="footer-nav">
+<a href="https://borisdracka.com/sk/">Domov</a>
+<a href="https://borisdracka.com/sk/blog/">Blog</a>
+<a href="https://borisdracka.com/blog/post-21">English version</a>
+<a href="https://x.com/BorisDracka" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;"><svg viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor;"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.259 5.63L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>@BorisDracka</a>
+<a href="https://borisdracka.beehiiv.com/subscribe">Odoberať</a>
+</div>
+</footer>
+
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "706cc547dcb04dcb918e771efc65a0bb"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>

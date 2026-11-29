@@ -9,9 +9,9 @@
 <link rel="apple-touch-icon" sizes="180x180" href="https://borisdracka.com/apple-touch-icon.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="https://borisdracka.com/icon-192.png" />
 <title>Knižnica agentov — CFO Unfiltered | Boris Dračka</title>
-<meta name="description" content="Sedem malých, read-only agentov zo Série CFO & AI — reporting, faktúry, FX, voľná hotovosť, priorita platieb, priorita vymáhania a nezvyčajné platby. Vzorové dáta, open source, jeden repozitár." />
+<meta name="description" content="Osem malých, read-only agentov zo Série CFO & AI — reporting, faktúry, FX, voľná hotovosť, priorita platieb, priorita vymáhania, nezvyčajné platby a opakované faktúry. Vzorové dáta, open source, jeden repozitár." />
 <meta property="og:title" content="Knižnica agentov — CFO Unfiltered" />
-<meta property="og:description" content="Sedem malých, read-only agentov zo Série CFO & AI. Vzorové dáta, open source, jeden repozitár." />
+<meta property="og:description" content="Osem malých, read-only agentov zo Série CFO & AI. Vzorové dáta, open source, jeden repozitár." />
 <meta property="og:image" content="https://borisdracka.com/og/agents.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -358,7 +358,7 @@ footer { padding: 24px; }
   "@id": "https://borisdracka.com/sk/agents#page",
   "name": "Knižnica agentov — CFO Unfiltered",
   "url": "https://borisdracka.com/sk/agents",
-  "description": "Sedem malých, read-only agentov zo Série CFO & AI — reporting, faktúry, FX, voľná hotovosť, priorita platieb, priorita vymáhania a nezvyčajné platby. Vzorové dáta, open source, jeden repozitár.",
+  "description": "Osem malých, read-only agentov zo Série CFO & AI — reporting, faktúry, FX, voľná hotovosť, priorita platieb, priorita vymáhania, nezvyčajné platby a opakované faktúry. Vzorové dáta, open source, jeden repozitár.",
   "inLanguage": "sk",
   "isPartOf": {
     "@type": "CreativeWorkSeries",
@@ -466,6 +466,20 @@ footer { padding: 24px; }
           "isBasedOn": "https://borisdracka.com/blog/post-16",
           "author": { "@type": "Person", "@id": "https://borisdracka.com/#person", "name": "Boris Dračka", "url": "https://borisdracka.com/" }
         }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "SoftwareSourceCode",
+          "name": "Recurring Invoice Agent",
+          "description": "Porovná každú opakovanú faktúru s prvou v evidencii a vypíše služby, ktoré nikto nepotvrdil ako používané, aj s dôvodom. Len hlási, nikdy nič nezruší ani neodošle.",
+          "programmingLanguage": "Python",
+          "codeRepository": "https://github.com/LuliBobo/cfo-agents",
+          "url": "https://github.com/LuliBobo/cfo-agents/blob/main/recurring_invoice_agent.py",
+          "isBasedOn": "https://borisdracka.com/blog/post-21",
+          "author": { "@type": "Person", "@id": "https://borisdracka.com/#person", "name": "Boris Dračka", "url": "https://borisdracka.com/" }
+        }
       }
     ]
   }
@@ -499,11 +513,11 @@ footer { padding: 24px; }
 <div class="page-header">
 <p class="kicker">Séria CFO &amp; AI</p>
 <h1>Knižnica agentov</h1>
-<p class="lede">Sedem malých agentov, ktoré doteraz v sérii vznikli — jeden pre každý príspevok, ktorý nejakého priniesol. Každý z nich len číta dáta a reportuje; žiadny z nich nehýbe peniazmi ani nič neodosiela sám od seba.</p>
+<p class="lede">Osem malých agentov, ktoré doteraz v sérii vznikli — jeden pre každý príspevok, ktorý nejakého priniesol. Každý z nich len číta dáta a reportuje; žiadny z nich nehýbe peniazmi ani nič neodosiela sám od seba.</p>
 </div>
 
 <div class="strip">
-<span>7 agentov</span>
+<span>8 agentov</span>
 <span>1 repozitár</span>
 <span>Len vzorové dáta</span>
 <span>Python, bez závislostí nad rámec requirements.txt</span>
@@ -610,10 +624,24 @@ footer { padding: 24px; }
 </div>
 </div>
 
+<div class="agent-card">
+<div class="agent-num">08</div>
+<div class="agent-body">
+<span class="agent-source">Z príspevku #21</span>
+<div class="agent-title">Recurring Invoice Agent</div>
+<p class="agent-desc">Porovná každú opakovanú faktúru s prvou v evidencii a vypíše služby, ktoré nikto nepotvrdil ako používané, aj s dôvodom. Len hlási, nikdy nič nezruší ani neodošle.</p>
+<div class="agent-links">
+<a href="/sk/blog/post-21">Čítaj viac →</a>
+<a href="/sk/blog/post-21-demo">Pozrieť si postup →</a>
+<a class="dim" href="https://github.com/LuliBobo/cfo-agents/blob/main/recurring_invoice_agent.py" target="_blank" rel="noopener">Zobraziť skript</a>
+</div>
+</div>
+</div>
+
 </div>
 
 <div class="disclaimer-box">
-<p>Všetkých sedem je osobný, nekomerčný prototyp postavený na vzorových dátach — nesúvisí so žiadnou spoločnosťou ani klientom. Každý je experiment v tom, čo by konkrétna opakujúca sa kontrola reálne potrebovala počítať, nič viac. Jeden repozitár: <a href="https://github.com/LuliBobo/cfo-agents" target="_blank" rel="noopener">github.com/LuliBobo/cfo-agents</a>.</p>
+<p>Všetkých osem je osobný, nekomerčný prototyp postavený na vzorových dátach — nesúvisí so žiadnou spoločnosťou ani klientom. Každý je experiment v tom, čo by konkrétna opakujúca sa kontrola reálne potrebovala počítať, nič viac. Jeden repozitár: <a href="https://github.com/LuliBobo/cfo-agents" target="_blank" rel="noopener">github.com/LuliBobo/cfo-agents</a>.</p>
 </div>
 
 <!-- SUBSCRIBE CTA -->
