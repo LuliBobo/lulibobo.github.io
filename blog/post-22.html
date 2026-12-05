@@ -392,7 +392,7 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
 
 <p class="disclaimer">The examples and architectures in this series are my personal educational, non-commercial experiments; they are not an offer of IT or consulting services.</p>
 
-<p class="lead">The invoice knew who sent it. Nobody knew who asked for it. Every check so far in this series compared something with something. Here there is nothing on the other side.</p>
+<p class="lead">The invoice knew who sent it. Nobody knew who asked for it. Several checks in this series compared something with something: a payment with the supplier's own history, a price with where it started. Here there is nothing on the other side.</p>
 
 <p>The case below is a composite. The company, the suppliers, the invoices, the amounts and the dates are invented and illustrative only. They don't describe a real company, supplier or incident.</p>
 
@@ -404,11 +404,11 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
 <div class="stat"><div class="num">2</div><div class="label">Where nobody can say who asked for it</div></div>
 </div>
 
-<p>In an illustrative month a company receives forty invoices. Thirty-four have an order, so each of them can be compared with it: the supplier, the amount, the quantity. Six have none. Four of those are ordinary: energy, a subscription, a courier, a training course booked by phone. Two are not: a research invoice and a marketing invoice, and nobody can say who asked for them. All six are correct in every field, and all six are paid.</p>
+<p>In an illustrative month a company receives forty invoices. Thirty-four have an order, so each of them can be compared with it: the supplier, the amount, the quantity. Six have none. Four of those are ordinary: rent, a subscription, a courier, a training course booked by phone. Two are not: a research invoice and a marketing invoice, and nobody can say who asked for them. All six are correct in every field, and all six are paid.</p>
 
 <table class="gap-table">
 <tr><th>Invoice</th><th>Amount</th><th>Type</th><th>Does anyone know who ordered it?</th></tr>
-<tr><td>Energy</td><td class="num-cell">1,200</td><td>recurring</td><td>yes (contract)</td></tr>
+<tr><td>Rent</td><td class="num-cell">1,200</td><td>recurring</td><td>yes (contract)</td></tr>
 <tr><td>Subscription</td><td class="num-cell">300</td><td>recurring</td><td>yes (service owner)</td></tr>
 <tr><td>Courier</td><td class="num-cell">150</td><td>small</td><td>yes</td></tr>
 <tr><td>Training</td><td class="num-cell">900</td><td>one-off</td><td>yes (by phone)</td></tr>
@@ -521,7 +521,7 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
   var cF = document.getElementById('obl-cF');
   var sceneEl = document.getElementById('obl-scene'), lineEl = document.getElementById('obl-line'), pauseBtn = document.getElementById('obl-pause');
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var T = {"head": ["Invoice", "Order", "Why / who", "Result"], "rows": ["Energy", "Subscription", "Courier", "Training", "Research", "Marketing"], "none": "none", "passes": "passes", "matched": "34 of 40 matched to an order", "nothing": "Nothing to compare with: all six pass", "why": ["on list", "on list", "on list", "on list", "who?", "who?"], "okres": "ok", "ask": "ask", "two": "Two questions, each with a name and a date", "chip": "Person decides", "scenes": [["1 · Forty invoices arrive", "Thirty-four have an order, so each is compared with it: supplier, amount, quantity. Six have none."], ["2 · Six without an order", "There is nothing on the other side. The check can only confirm that each invoice adds up. All six do, so all six are paid."], ["3 · Sorted, not blocked", "Four fall under a written list of costs that need no order. For the other two the check asks who ordered them and by when, and a person decides."]], "pause": "Pause", "play": "Play"};
+  var T = {"head": ["Invoice", "Order", "Why / who", "Result"], "rows": ["Rent", "Subscription", "Courier", "Training", "Research", "Marketing"], "none": "none", "passes": "passes", "matched": "34 of 40 matched to an order", "nothing": "Nothing to compare with: all six pass", "why": ["on list", "on list", "on list", "on list", "who?", "who?"], "okres": "ok", "ask": "ask", "two": "Two questions, each with a name and a date", "chip": "Person decides", "scenes": [["1 · Forty invoices arrive", "Thirty-four have an order, so each is compared with it: supplier, amount, quantity. Six have none."], ["2 · Six without an order", "There is nothing on the other side. The check can only confirm that each invoice adds up. All six do, so all six are paid."], ["3 · Sorted, not blocked", "Four fall under a written list of costs that need no order. For the other two the check asks who ordered them and by when, and a person decides."]], "pause": "Pause", "play": "Play"};
   var tw = document.createElement('div'); tw.className = 'tw'; stage.appendChild(tw);
   var C = [[], [], [], []], all = [];
   T.head.forEach(function (h) { var d = document.createElement('div'); d.className = 'h'; d.textContent = h; tw.appendChild(d); });
@@ -590,7 +590,7 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
 
 <h2>Without an order is not the same as wrong</h2>
 
-<p>Energy, rent, a subscription and a small purchase made by phone are ordinary costs, and many companies handle them without an order on purpose. A check that stops every invoice without an order would stop real payments, and would teach everybody to create the order after the invoice arrives. So it can't decide. It can separate the invoices that are expected to have no order from the ones that just happen to have none, and ask a named person about the second group.</p>
+<p>Rent, a subscription, a courier and a small purchase made by phone are ordinary costs, and many companies handle them without an order on purpose. A check that stops every invoice without an order would stop real payments, and would teach everybody to create the order after the invoice arrives. So it can't decide. It can separate the invoices that are expected to have no order from the ones that just happen to have none, and ask a named person about the second group.</p>
 
 <table class="gap-table">
 <tr><th>What it looks like</th><th>What's actually true</th></tr>
@@ -614,7 +614,7 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
 
 <h2>The same pattern as the earlier posts</h2>
 
-<p>Post #21 asked who decided that the price should rise. Here nobody decided that the cost should exist, or at least nobody left a trace. Post #18 asked who owns an invoice; here the question comes one step earlier: who asked for it. Posts #16 and #21 asked "compared with what?", and here the honest answer is "with nothing", which is the finding. Post #17 looked at how a share moves from month to month, and that helps here too: a rising share of costs without an order is a signal. Post #8 applies as well. A warning on every invoice without an order is noise, so the list of expected exceptions is part of the design.</p>
+<p>Post #21 asked who decided that the price should rise. Here nobody decided that the cost should exist, or at least nobody left a trace. Post #18 asked who owns an invoice; here the question comes one step earlier: who asked for it. Posts #16 and #21 asked "compared with what?", and here the honest answer is "with nothing", which is the finding. Post #17 showed how a total hides the part that sits under it, and that applies here too: the share of costs without an order can sit unnoticed inside the total, and a rising share is a signal. Post #8 applies as well. A warning on every invoice without an order is noise, so the list of expected exceptions is part of the design.</p>
 
 <p>I'm not a lawyer, an auditor or a procurement specialist. Which purchases need an order, and what your internal rules or contracts require, is a question for the people responsible for them, not for this post.</p>
 
@@ -622,11 +622,11 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
 
 <table class="gap-table">
 <tr><th>Element</th><th>Why it matters</th></tr>
-<tr><td>A written list of costs that need no order (for example energy, rent, subscriptions under a limit)</td><td>An exception is a decision, not a default</td></tr>
+<tr><td>A written list of costs that need no order (for example rent, subscriptions under a limit, courier fees)</td><td>An exception is a decision, not a default</td></tr>
 <tr><td>For an invoice outside the list, the name of the person who ordered it, a name and not a department, before the payment goes out</td><td>Without a name there is nobody to ask (Post #18)</td></tr>
 <tr><td>A deadline, and a route: who is asked, and what happens when the time is up</td><td>Without a deadline the question hangs</td></tr>
 <tr><td>Orders created after the invoice date, tracked as a signal of their own</td><td>They only approve something already done</td></tr>
-<tr><td>The share of costs without an order, by supplier and by month</td><td>A rising share is a signal (Posts #17 and #21)</td></tr>
+<tr><td>The share of costs without an order, by supplier and by month</td><td>A total hides the parts, and a rising share is a signal (Posts #17 and #21)</td></tr>
 <tr><td>A person decides, and the check blocks and cancels nothing by itself</td><td>The responsibility stays with someone who can be asked</td></tr>
 </table>
 

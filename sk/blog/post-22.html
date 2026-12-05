@@ -392,7 +392,7 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
 
 <p class="disclaimer">Príklady a architektúry v tejto sérii vznikajú ako moje osobné vzdelávacie a nekomerčné experimenty; nejde o ponuku IT alebo poradenských služieb.</p>
 
-<p class="lead">Faktúra vedela, kto ju poslal. Nikto nevedel, kto ju chcel. Každá doterajšia kontrola v tejto sérii porovnávala niečo s niečím. Tu na druhej strane nie je nič.</p>
+<p class="lead">Faktúra vedela, kto ju poslal. Nikto nevedel, kto ju chcel. Niekoľko kontrol v tejto sérii porovnávalo niečo s niečím: platbu s históriou dodávateľa, cenu s tým, kde začala. Tu na druhej strane nie je nič.</p>
 
 <p>Prípad nižšie je kompozit. Firma, dodávatelia, faktúry, sumy aj dátumy sú vymyslené a len ilustratívne. Nepopisujú skutočnú firmu, dodávateľa ani udalosť.</p>
 
@@ -404,11 +404,11 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
 <div class="stat"><div class="num">2</div><div class="label">Pri ktorých nikto nevie povedať, kto ich chcel</div></div>
 </div>
 
-<p>V ilustratívnom mesiaci príde firme štyridsať faktúr. Tridsaťštyri má objednávku, takže sa každá môže porovnať s ňou: dodávateľ, suma, množstvo. Šesť ju nemá. Štyri z nich sú bežné: energie, predplatné, kuriér a školenie dohodnuté telefonicky. Dve nie sú: faktúra za prieskum a faktúra za marketing a nikto nevie povedať, kto ich chcel. Všetkých šesť je správnych v každom poli a všetkých šesť sa zaplatí.</p>
+<p>V ilustratívnom mesiaci príde firme štyridsať faktúr. Tridsaťštyri má objednávku, takže sa každá môže porovnať s ňou: dodávateľ, suma, množstvo. Šesť ju nemá. Štyri z nich sú bežné: nájom, predplatné, kuriér a školenie dohodnuté telefonicky. Dve nie sú: faktúra za prieskum a faktúra za marketing a nikto nevie povedať, kto ich chcel. Všetkých šesť je správnych v každom poli a všetkých šesť sa zaplatí.</p>
 
 <table class="gap-table">
 <tr><th>Faktúra</th><th>Suma</th><th>Typ</th><th>Vie niekto, kto ju objednal?</th></tr>
-<tr><td>Energie</td><td class="num-cell">1 200</td><td>opakovaná</td><td>áno (zmluva)</td></tr>
+<tr><td>Nájom</td><td class="num-cell">1 200</td><td>opakovaná</td><td>áno (zmluva)</td></tr>
 <tr><td>Predplatné</td><td class="num-cell">300</td><td>opakovaná</td><td>áno (vlastník služby)</td></tr>
 <tr><td>Kuriér</td><td class="num-cell">150</td><td>drobná</td><td>áno</td></tr>
 <tr><td>Školenie</td><td class="num-cell">900</td><td>jednorazová</td><td>áno (telefonicky)</td></tr>
@@ -521,7 +521,7 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
   var cF = document.getElementById('obl-cF');
   var sceneEl = document.getElementById('obl-scene'), lineEl = document.getElementById('obl-line'), pauseBtn = document.getElementById('obl-pause');
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var T = {"head": ["Faktúra", "Objednávka", "Dôvod / kto", "Výsledok"], "rows": ["Energie", "Predplatné", "Kuriér", "Školenie", "Prieskum", "Marketing"], "none": "žiadna", "passes": "prejde", "matched": "34 zo 40 zhodných s objednávkou", "nothing": "Nie je s čím porovnať: všetkých šesť prejde", "why": ["v zozname", "v zozname", "v zozname", "v zozname", "kto?", "kto?"], "okres": "ok", "ask": "opýtať", "two": "Dve otázky, každá s menom a termínom", "chip": "Rozhodne človek", "scenes": [["1 · Príde štyridsať faktúr", "Tridsaťštyri má objednávku, takže sa každá porovná s ňou: dodávateľ, suma, množstvo. Šesť ju nemá."], ["2 · Šesť bez objednávky", "Na druhej strane nie je nič. Kontrola vie len potvrdiť, že faktúra sedí. Sedí všetkých šesť, takže sa zaplatí všetkých šesť."], ["3 · Roztriedené, nie zablokované", "Štyri patria do písomného zoznamu nákladov, ktoré objednávku nepotrebujú. Pri ostatných dvoch sa kontrola spýta, kto ich objednal a do kedy, a rozhodne človek."]], "pause": "Pozastaviť", "play": "Spustiť"};
+  var T = {"head": ["Faktúra", "Objednávka", "Dôvod / kto", "Výsledok"], "rows": ["Nájom", "Predplatné", "Kuriér", "Školenie", "Prieskum", "Marketing"], "none": "žiadna", "passes": "prejde", "matched": "34 zo 40 zhodných s objednávkou", "nothing": "Nie je s čím porovnať: všetkých šesť prejde", "why": ["v zozname", "v zozname", "v zozname", "v zozname", "kto?", "kto?"], "okres": "ok", "ask": "opýtať", "two": "Dve otázky, každá s menom a termínom", "chip": "Rozhodne človek", "scenes": [["1 · Príde štyridsať faktúr", "Tridsaťštyri má objednávku, takže sa každá porovná s ňou: dodávateľ, suma, množstvo. Šesť ju nemá."], ["2 · Šesť bez objednávky", "Na druhej strane nie je nič. Kontrola vie len potvrdiť, že faktúra sedí. Sedí všetkých šesť, takže sa zaplatí všetkých šesť."], ["3 · Roztriedené, nie zablokované", "Štyri patria do písomného zoznamu nákladov, ktoré objednávku nepotrebujú. Pri ostatných dvoch sa kontrola spýta, kto ich objednal a do kedy, a rozhodne človek."]], "pause": "Pozastaviť", "play": "Spustiť"};
   var tw = document.createElement('div'); tw.className = 'tw'; stage.appendChild(tw);
   var C = [[], [], [], []], all = [];
   T.head.forEach(function (h) { var d = document.createElement('div'); d.className = 'h'; d.textContent = h; tw.appendChild(d); });
@@ -590,7 +590,7 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
 
 <h2>Bez objednávky neznamená zlé</h2>
 
-<p>Energie, nájom, predplatné a drobný nákup dohodnutý telefonicky sú bežné náklady a mnohé firmy ich zámerne vybavujú bez objednávky. Kontrola, ktorá by zastavila každú faktúru bez objednávky, by zastavila skutočné platby a naučila by všetkých vystaviť objednávku až po príchode faktúry. Takže nemôže rozhodovať. Vie oddeliť faktúry, ktoré sa bez objednávky očakávajú, od tých, ktoré ju len náhodou nemajú, a pri druhej skupine sa spýtať pomenovaného človeka.</p>
+<p>Nájom, predplatné, kuriér a drobný nákup dohodnutý telefonicky sú bežné náklady a mnohé firmy ich zámerne vybavujú bez objednávky. Kontrola, ktorá by zastavila každú faktúru bez objednávky, by zastavila skutočné platby a naučila by všetkých vystaviť objednávku až po príchode faktúry. Takže nemôže rozhodovať. Vie oddeliť faktúry, ktoré sa bez objednávky očakávajú, od tých, ktoré ju len náhodou nemajú, a pri druhej skupine sa spýtať pomenovaného človeka.</p>
 
 <table class="gap-table">
 <tr><th>Ako to vyzerá</th><th>Ako to naozaj je</th></tr>
@@ -614,7 +614,7 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
 
 <h2>Rovnaký vzorec ako v predchádzajúcich príspevkoch</h2>
 
-<p>Príspevok #21 sa pýtal, kto rozhodol, že cena má rásť. Tu nikto nerozhodol, že náklad má vzniknúť, alebo aspoň nikto nenechal stopu. Príspevok #18 sa pýtal, kto faktúru vlastní; tu prichádza otázka o krok skôr: kto ju chcel. Príspevky #16 a #21 sa pýtali „s čím porovnávam?“ a tu je úprimná odpoveď „s ničím“, čo je zistenie samo osebe. Príspevok #17 sledoval, ako sa podiel mení z mesiaca na mesiac, a to pomáha aj tu: rastúci podiel nákladov bez objednávky je signál. Platí aj Príspevok #8. Upozornenie pri každej faktúre bez objednávky je šum, takže zoznam očakávaných výnimiek patrí k návrhu.</p>
+<p>Príspevok #21 sa pýtal, kto rozhodol, že cena má rásť. Tu nikto nerozhodol, že náklad má vzniknúť, alebo aspoň nikto nenechal stopu. Príspevok #18 sa pýtal, kto faktúru vlastní; tu prichádza otázka o krok skôr: kto ju chcel. Príspevky #16 a #21 sa pýtali „s čím porovnávam?“ a tu je úprimná odpoveď „s ničím“, čo je zistenie samo osebe. Príspevok #17 ukázal, ako súčet skryje časť, ktorá je pod ním, a to platí aj tu: podiel nákladov bez objednávky sa môže stratiť v celkovom súčte a rastúci podiel je signál. Platí aj Príspevok #8. Upozornenie pri každej faktúre bez objednávky je šum, takže zoznam očakávaných výnimiek patrí k návrhu.</p>
 
 <p>Nie som právnik, audítor ani odborník na nákup. Ktoré nákupy potrebujú objednávku a čo vyžadujú vaše interné pravidlá alebo zmluvy, je otázka pre ľudí, ktorí za ne zodpovedajú, nie pre tento príspevok.</p>
 
@@ -622,11 +622,11 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
 
 <table class="gap-table">
 <tr><th>Prvok</th><th>Prečo na ňom záleží</th></tr>
-<tr><td>Písomný zoznam nákladov, ktoré objednávku nepotrebujú (napríklad energie, nájom, predplatné do limitu)</td><td>Výnimka je rozhodnutie, nie predvolené nastavenie</td></tr>
+<tr><td>Písomný zoznam nákladov, ktoré objednávku nepotrebujú (napríklad nájom, predplatné do limitu, kuriérske služby)</td><td>Výnimka je rozhodnutie, nie predvolené nastavenie</td></tr>
 <tr><td>Pri faktúre mimo zoznamu meno človeka, ktorý ju objednal, meno a nie oddelenie, ešte pred odchodom platby</td><td>Bez mena nie je koho sa spýtať (Príspevok #18)</td></tr>
 <tr><td>Termín a trasa: koho sa kontrola pýta a čo sa stane po uplynutí času</td><td>Bez termínu otázka visí</td></tr>
 <tr><td>Objednávky vystavené po dátume faktúry, sledované ako samostatný signál</td><td>Iba dodatočne schvaľujú hotovú vec</td></tr>
-<tr><td>Podiel nákladov bez objednávky podľa dodávateľa a mesiaca</td><td>Rastúci podiel je signál (Príspevky #17 a #21)</td></tr>
+<tr><td>Podiel nákladov bez objednávky podľa dodávateľa a mesiaca</td><td>Súčet skrýva časti a rastúci podiel je signál (Príspevky #17 a #21)</td></tr>
 <tr><td>Rozhodne človek a kontrola sama nič nezablokuje ani nezruší</td><td>Zodpovednosť ostáva u niekoho, koho sa dá spýtať</td></tr>
 </table>
 
