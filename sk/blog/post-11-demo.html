@@ -259,7 +259,7 @@ INV-02  Core SaaS Platform       3,200  due in 9d   CRITICAL  <span class="out-w
 <div class="tech-grid">
 <div class="tech-card"><h4>Zdroj dát</h4><p>Obyčajné CSV s otvorenými faktúrami — žiadne prepojenie na ERP, žiadny živý prístup k banke, nič nad rámec vzorových dát.</p></div>
 <div class="tech-card"><h4>Výpočet</h4><p>Bežný Python bez externých knižníc — výpočet dní do splatnosti a dve kontroly príznakov.</p></div>
-<div class="tech-card"><h4>Nastaviteľné signály</h4><p>To, ktoré príznaky sa počítajú ako „kritické", aj prah pre zľavu sú parametre príkazového riadku, nie pevne zadané hodnoty.</p></div>
+<div class="tech-card"><h4>Signály sú v dátach</h4><p>To, ktorí dodávatelia sa počítajú ako „kritickí", určuje stĺpec <code>critical_vendor</code> v CSV súbore, nie skript. Jediný argument príkazového riadku je cesta k súboru CSV.</p></div>
 <div class="tech-card"><h4>Len na čítanie</h4><p>Skript iba číta a reportuje. Sám nenaplánuje ani neodošle jedinú platbu.</p></div>
 </div>
 

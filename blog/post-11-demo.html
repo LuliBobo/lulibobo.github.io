@@ -259,7 +259,7 @@ INV-02  Core SaaS Platform       3,200  due in 9d   CRITICAL  <span class="out-w
 <div class="tech-grid">
 <div class="tech-card"><h4>Data source</h4><p>A plain CSV of open invoices — no ERP connection, no live banking access, nothing beyond sample data.</p></div>
 <div class="tech-card"><h4>Calculation</h4><p>Standard Python, no external dependencies — a days-to-due calculation and two flag checks.</p></div>
-<div class="tech-card"><h4>Configurable signals</h4><p>Which flags count as "critical" and the discount threshold are command-line arguments, not hardcoded.</p></div>
+<div class="tech-card"><h4>Signals live in the data</h4><p>Which vendors count as "critical" is set by the <code>critical_vendor</code> column in the CSV, not decided by the script. The only command-line argument is the path to the CSV file.</p></div>
 <div class="tech-card"><h4>Read-only by design</h4><p>The script only reads and reports. It doesn't schedule or send a single payment on its own.</p></div>
 </div>
 
