@@ -177,15 +177,15 @@ footer { padding: 24px 20px; flex-direction: column; }
 <div class="stat-strip">
 <div class="stat"><div class="num">8</div><div class="label">Sample invoices scored</div></div>
 <div class="stat"><div class="num">2 of 8</div><div class="label">Reordered ahead of an older invoice because of a critical-vendor flag</div></div>
-<div class="stat"><div class="num">€8,750</div><div class="label">Invoice kept near the front for a 2%-in-10-days discount most payment runs miss</div></div>
+<div class="stat"><div class="num">€8,750</div><div class="label">Invoice with a 2%-in-10-days discount window: shown in the data, but in this version it does not change the rank</div></div>
 </div>
 
 <div class="pullquote">
-<p>The script doesn't decide who's important. It just writes down, in one place, the same signals someone was already weighing invoice by invoice — a due date, a discount window, a flag for a critical vendor.</p>
+<p>The script doesn't decide who's important. It just writes down, in one place, the same signals someone was already weighing invoice by invoice — a due date, a flag for a critical vendor, and a discount window (shown, but not yet used in the ranking).</p>
 </div>
 
 <h2>The sample data</h2>
-<p>Eight open invoices, each with a due date, an amount, whether a discount applies, and whether the vendor is flagged as critical. Two of them move ahead of an older invoice once those signals are counted.</p>
+<p>Eight open invoices, each with a due date, an amount, whether a discount applies, and whether the vendor is flagged as critical. Two of them move ahead of an older invoice once the critical-vendor flag is counted.</p>
 
 <div class="balance-window">
 <div class="bw-header"><span class="bw-dot"></span><span class="bw-dot"></span><span class="bw-dot"></span>&nbsp;&nbsp;open_invoices.csv — sample data<button class="bw-pause" id="bwPause" type="button" aria-pressed="false">Pause</button></div>
@@ -211,8 +211,8 @@ footer { padding: 24px 20px; flex-direction: column; }
 <div class="pipeline">
 <div class="step"><div class="step-num">1</div><div class="step-text"><strong>Load the invoices</strong><span>Reads a CSV with one row per invoice: vendor, amount, due date, discount terms, critical-vendor flag.</span></div></div>
 <div class="step"><div class="step-num">2</div><div class="step-text"><strong>Compute days to due</strong><span>For each invoice, calculates how many days remain until the printed due date.</span></div></div>
-<div class="step"><div class="step-num">3</div><div class="step-text"><strong>Apply priority signals</strong><span>Checks two overrides: an active early-payment discount window, and a critical-vendor flag.</span></div></div>
-<div class="step"><div class="step-num">4</div><div class="step-text"><strong>Re-rank the queue</strong><span>Invoices carrying a priority signal move to the front; everything else keeps its due-date order.</span></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-text"><strong>Apply priority signals</strong><span>Reads the discount terms and the critical-vendor flag. In this version only the critical-vendor flag changes the rank.</span></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-text"><strong>Re-rank the queue</strong><span>Invoices flagged as critical move to the front; everything else keeps its due-date order.</span></div></div>
 <div class="step"><div class="step-num">5</div><div class="step-text"><strong>Print the suggested run</strong><span>Lists the invoices in suggested payment order, flagging which ones moved.</span></div></div>
 </div>
 
@@ -258,7 +258,7 @@ INV-02  Core SaaS Platform       3,200  due in 9d   CRITICAL  <span class="out-w
 <h2>What it's built from</h2>
 <div class="tech-grid">
 <div class="tech-card"><h4>Data source</h4><p>A plain CSV of open invoices — no ERP connection, no live banking access, nothing beyond sample data.</p></div>
-<div class="tech-card"><h4>Calculation</h4><p>Standard Python, no external dependencies — a days-to-due calculation and two flag checks.</p></div>
+<div class="tech-card"><h4>Calculation</h4><p>Standard Python, no external dependencies — a days-to-due calculation and a critical-vendor flag check.</p></div>
 <div class="tech-card"><h4>Signals live in the data</h4><p>Which vendors count as "critical" is set by the <code>critical_vendor</code> column in the CSV, not decided by the script. The only command-line argument is the path to the CSV file.</p></div>
 <div class="tech-card"><h4>Read-only by design</h4><p>The script only reads and reports. It doesn't schedule or send a single payment on its own.</p></div>
 </div>

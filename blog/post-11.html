@@ -466,7 +466,7 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
 
 <p>It needs the same shape of mechanism as the idle-cash check in the last post: a set of signals to compare against a rule, and an output that ranks the queue instead of just listing it. Here the signals are the due date, an active discount window, and whether the vendor is flagged as critical — and the rule is which of those, if any, should move an invoice ahead of an older one.</p>
 
-<p>I put together a small script that does exactly that against sample data: it reads a set of open invoices, checks each one for a discount window or a critical-vendor flag, and prints a suggested payment order — nothing connected to a real vendor list, no live banking or ERP access, just the ranking logic itself. It sits in the same personal, non-commercial repository as the earlier demos in this series.</p>
+<p>I put together a small script that does exactly that against sample data: it reads a set of open invoices, reads each one's discount terms and critical-vendor flag, moves the flagged vendors to the front, and prints a suggested payment order — nothing connected to a real vendor list, no live banking or ERP access, just the ranking logic itself. It sits in the same personal, non-commercial repository as the earlier demos in this series.</p>
 
 <div class="github-section">
 <h3>There's a small prototype for this</h3>

@@ -466,7 +466,7 @@ h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
 
 <p>Potrebuje rovnaký typ mechanizmu ako kontrola voľnej hotovosti z minulého príspevku: súbor signálov na porovnanie s pravidlom a výstup, ktorý frontu zoradí namiesto toho, aby ju len vypísal. Tu sú signálmi dátum splatnosti, otvorené zľavové okno a to, či je dodávateľ označený ako kritický — a pravidlom je, ktorý z týchto signálov, ak vôbec niektorý, má faktúru posunúť pred staršiu.</p>
 
-<p>Pripravil som si na to malý skript, ktorý presne toto robí nad vzorovými dátami: načíta zoznam otvorených faktúr, skontroluje pri každej zľavové okno alebo príznak kritického dodávateľa a vypíše navrhované poradie platieb — nič naviazané na reálny zoznam dodávateľov, žiadny živý prístup k banke či ERP systému, len samotná logika zoraďovania. Je v tom istom osobnom, nekomerčnom repozitári ako predchádzajúce demá z tejto série.</p>
+<p>Pripravil som si na to malý skript, ktorý presne toto robí nad vzorovými dátami: načíta zoznam otvorených faktúr, načíta pri každej zľavové podmienky a príznak kritického dodávateľa, kritických dodávateľov posunie dopredu a vypíše navrhované poradie platieb — nič naviazané na reálny zoznam dodávateľov, žiadny živý prístup k banke či ERP systému, len samotná logika zoraďovania. Je v tom istom osobnom, nekomerčnom repozitári ako predchádzajúce demá z tejto série.</p>
 
 <div class="github-section">
 <h3>Existuje na to malý prototyp</h3>

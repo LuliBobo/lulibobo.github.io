@@ -177,15 +177,15 @@ footer { padding: 24px 20px; flex-direction: column; }
 <div class="stat-strip">
 <div class="stat"><div class="num">8</div><div class="label">Skontrolovaných vzorových faktúr</div></div>
 <div class="stat"><div class="num">2 zo 8</div><div class="label">Preradených pred staršiu faktúru kvôli príznaku kritického dodávateľa</div></div>
-<div class="stat"><div class="num">8 750 €</div><div class="label">Faktúra ponechaná vpredu kvôli zľave 2 % pri úhrade do 10 dní, ktorú väčšina platobných behov prehliadne</div></div>
+<div class="stat"><div class="num">8 750 €</div><div class="label">Faktúra s oknom na zľavu 2 % do 10 dní: v dátach je vidieť, ale v tejto verzii poradie nemení</div></div>
 </div>
 
 <div class="pullquote">
-<p>Skript nerozhoduje o tom, kto je dôležitý. Len na jedno miesto zapíše tie isté signály, ktoré niekto už aj tak zvažoval faktúru po faktúre — dátum splatnosti, zľavové okno, príznak kritického dodávateľa.</p>
+<p>Skript nerozhoduje o tom, kto je dôležitý. Len na jedno miesto zapíše tie isté signály, ktoré niekto už aj tak zvažoval faktúru po faktúre — dátum splatnosti, príznak kritického dodávateľa a zľavové okno (zobrazené, ale zatiaľ nepoužité pri zoradení).</p>
 </div>
 
 <h2>Vzorové dáta</h2>
-<p>Osem otvorených faktúr, každá s dátumom splatnosti, sumou, prípadnou zľavou a príznakom, či je dodávateľ označený ako kritický. Dve z nich sa posunú pred staršiu faktúru, keď sa tieto signály započítajú.</p>
+<p>Osem otvorených faktúr, každá s dátumom splatnosti, sumou, prípadnou zľavou a príznakom, či je dodávateľ označený ako kritický. Dve z nich sa posunú pred staršiu faktúru, keď sa započíta príznak kritického dodávateľa.</p>
 
 <div class="balance-window">
 <div class="bw-header"><span class="bw-dot"></span><span class="bw-dot"></span><span class="bw-dot"></span>&nbsp;&nbsp;open_invoices.csv — vzorové dáta<button class="bw-pause" id="bwPause" type="button" aria-pressed="false">Pauza</button></div>
@@ -211,8 +211,8 @@ footer { padding: 24px 20px; flex-direction: column; }
 <div class="pipeline">
 <div class="step"><div class="step-num">1</div><div class="step-text"><strong>Načítanie faktúr</strong><span>Načíta CSV s jedným riadkom na faktúru: dodávateľ, suma, dátum splatnosti, zľavové podmienky, príznak kritického dodávateľa.</span></div></div>
 <div class="step"><div class="step-num">2</div><div class="step-text"><strong>Výpočet dní do splatnosti</strong><span>Pre každú faktúru vypočíta, koľko dní zostáva do vytlačeného dátumu splatnosti.</span></div></div>
-<div class="step"><div class="step-num">3</div><div class="step-text"><strong>Aplikovanie prioritných signálov</strong><span>Skontroluje dva prepínače: otvorené okno na zľavu za skorú úhradu a príznak kritického dodávateľa.</span></div></div>
-<div class="step"><div class="step-num">4</div><div class="step-text"><strong>Preusporiadanie fronty</strong><span>Faktúry s prioritným signálom sa posunú dopredu; ostatné si zachovajú svoje poradie podľa splatnosti.</span></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-text"><strong>Aplikovanie prioritných signálov</strong><span>Načíta zľavové podmienky a príznak kritického dodávateľa. V tejto verzii poradie mení len príznak kritického dodávateľa.</span></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-text"><strong>Preusporiadanie fronty</strong><span>Faktúry označené ako kritické sa posunú dopredu; ostatné si zachovajú svoje poradie podľa splatnosti.</span></div></div>
 <div class="step"><div class="step-num">5</div><div class="step-text"><strong>Výpis navrhovaného behu</strong><span>Vypíše faktúry v navrhovanom poradí platieb a označí, ktoré sa posunuli.</span></div></div>
 </div>
 
@@ -258,7 +258,7 @@ INV-02  Core SaaS Platform       3,200  due in 9d   CRITICAL  <span class="out-w
 <h2>Z čoho je postavený</h2>
 <div class="tech-grid">
 <div class="tech-card"><h4>Zdroj dát</h4><p>Obyčajné CSV s otvorenými faktúrami — žiadne prepojenie na ERP, žiadny živý prístup k banke, nič nad rámec vzorových dát.</p></div>
-<div class="tech-card"><h4>Výpočet</h4><p>Bežný Python bez externých knižníc — výpočet dní do splatnosti a dve kontroly príznakov.</p></div>
+<div class="tech-card"><h4>Výpočet</h4><p>Bežný Python bez externých knižníc — výpočet dní do splatnosti a kontrola príznaka kritického dodávateľa.</p></div>
 <div class="tech-card"><h4>Signály sú v dátach</h4><p>To, ktorí dodávatelia sa počítajú ako „kritickí", určuje stĺpec <code>critical_vendor</code> v CSV súbore, nie skript. Jediný argument príkazového riadku je cesta k súboru CSV.</p></div>
 <div class="tech-card"><h4>Len na čítanie</h4><p>Skript iba číta a reportuje. Sám nenaplánuje ani neodošle jedinú platbu.</p></div>
 </div>
