@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="https://borisdracka.com/favicon.ico" />
+<link rel="icon" type="image/png" sizes="32x32" href="https://borisdracka.com/favicon-32x32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="https://borisdracka.com/favicon-16x16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="https://borisdracka.com/apple-touch-icon.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="https://borisdracka.com/icon-192.png" />
+<title>Otázka, na ktorú nikto neodpovie. | CFO Unfiltered</title>
+<meta name="description" content="Príspevok #24 z 50 v sérii The CFO &amp; AI Series: prečo kontrola, ktorá nájde skutočný problém, nemusí nič zmeniť, keď jej otázka ostane bez odpovede, prečo je mlčanie tiež odpoveď a čo musí obsahovať krok po nájdení, kým platba odíde.">
+<link rel="canonical" href="https://borisdracka.com/sk/blog/post-24">
+<link rel="alternate" hreflang="en" href="https://borisdracka.com/blog/post-24">
+<link rel="alternate" hreflang="sk" href="https://borisdracka.com/sk/blog/post-24">
+<link rel="alternate" hreflang="x-default" href="https://borisdracka.com/blog/post-24">
+
+<meta property="og:title" content="Otázka, na ktorú nikto neodpovie.">
+<meta property="og:description" content="Prečo kontrola, ktorá nájde skutočný problém, nemusí nič zmeniť, keď jej otázka ostane bez odpovede, prečo je mlčanie tiež odpoveď a čo musí obsahovať krok po nájdení, kým platba odíde.">
+<meta property="og:image" content="https://borisdracka.com/og/post-24.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://borisdracka.com/sk/blog/post-24">
+<meta property="og:type" content="article">
+<meta property="article:author" content="Boris Dračka">
+<meta property="article:published_time" content="2026-12-20T09:00:00+01:00">
+<meta property="article:section" content="Finance">
+<meta property="article:tag" content="Kontroly">
+<meta property="article:tag" content="Otázky">
+<meta property="article:tag" content="Rozhodnutia">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BorisDracka">
+<meta name="twitter:image" content="https://borisdracka.com/og/post-24.png">
+
+<link rel="stylesheet" href="/fonts/plex.css">
+
+<style>
+:root {
+--orange: #C21F2F;
+--orange-d: #9A1824;
+--dark: #1A1714;
+--mid: #4E483F;
+--light: #F3F0E7;
+--white: #FBF9F3;
+--border: #DCD5C7;
+--gray: #999999;
+--gray-on-dark: #AAAAAA;
+--gray-light-on-dark: #BBBBBB;
+--nav-bg: rgba(255,255,255,0.96);
+}
+* { box-sizing: border-box; }
+body {
+margin: 0;
+background: var(--white);
+color: var(--dark);
+font-family: 'IBM Plex Sans', sans-serif;
+line-height: 1.6;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--orange); }
+
+/* Site header */
+.site-header {
+height: 56px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 24px;
+position: sticky;
+top: 0;
+background: var(--nav-bg);
+backdrop-filter: blur(8px);
+border-bottom: 1px solid #eee;
+z-index: 100;
+}
+.site-header .logo {
+font-size: 15px;
+font-weight: 700;
+color: #1A1714;
+text-decoration: none;
+letter-spacing: -0.02em;
+}
+.site-header nav a {
+font-size: 13px;
+color: #666;
+text-decoration: none;
+margin-left: 20px;
+}
+.site-header nav a:hover { color: var(--dark); }
+.site-header nav a.lang-active { color: var(--orange); font-weight: 700; }
+@media (max-width: 600px) {
+.site-header nav { gap: 14px; } .site-header nav a[href*="x.com"] { display: none; } .site-header .btn-subscribe { padding: 7px 12px; font-size: 12px; } .site-header .logo { font-size: 13px; }
+}
+
+/* Hero */
+.hero {
+background: var(--dark);
+padding: 56px 24px 48px;
+}
+.hero-inner { max-width: 720px; margin: 0 auto; }
+.kicker {
+font-size: 0.8rem;
+font-weight: 700;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+color: var(--orange);
+margin-bottom: 16px;
+}
+.hero h1 {
+color: white;
+font-size: clamp(26px, 5vw, 46px);
+font-weight: 900;
+line-height: 1.15;
+letter-spacing: -1.5px;
+margin: 0 0 14px;
+}
+.hero-subtitle {
+color: var(--gray-light-on-dark);
+font-size: 1.05rem;
+line-height: 1.6;
+margin: 0 0 22px;
+max-width: 620px;
+}
+.hero-meta {
+font-size: 13px;
+color: var(--gray-on-dark);
+margin-bottom: 16px;
+}
+.series-label {
+display: inline-block;
+background: var(--orange);
+color: white;
+font-size: 12px;
+font-weight: 700;
+border-radius: 4px;
+padding: 3px 10px;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+
+/* Article */
+.article {
+max-width: 720px;
+margin: 0 auto;
+padding: 52px 24px 80px;
+}
+.article p {
+font-size: 18px;
+line-height: 1.75;
+margin: 0 0 24px;
+color: var(--dark);
+}
+.article p.lead {
+font-size: 21px;
+font-weight: 400;
+line-height: 1.6;
+}
+.article p.disclaimer {
+font-size: 14px;
+font-style: italic;
+color: var(--mid);
+border-left: 3px solid var(--border);
+padding: 4px 0 4px 16px;
+margin: 0 0 32px;
+}
+.article h2 {
+font-size: 22px;
+font-weight: 700;
+letter-spacing: -0.5px;
+color: var(--dark);
+margin: 44px 0 18px;
+}
+
+/* Pullquote */
+.pullquote {
+border-left: 4px solid #C21F2F;
+background: #F3F0E7;
+border-radius: 0 8px 8px 0;
+padding: 20px 24px;
+margin: 32px 0;
+}
+.pullquote p {
+font-size: 20px;
+font-style: italic;
+color: #333;
+line-height: 1.6;
+margin: 0;
+}
+
+/* Stat box */
+.stat-box {
+background: #1A1714;
+border-radius: 14px;
+padding: 28px 32px;
+margin: 32px 0 40px;
+display: flex;
+gap: 28px;
+flex-wrap: wrap;
+justify-content: space-around;
+}
+.stat-box .stat { text-align: center; flex: 1 1 160px; }
+.stat-box .num {
+font-size: 32px;
+font-weight: 900;
+color: #C21F2F;
+line-height: 1;
+}
+.stat-box .label {
+font-size: 12px;
+letter-spacing: 0.5px;
+color: #aaa;
+margin-top: 8px;
+}
+
+/* Gap table */
+.gap-table {
+width: 100%;
+border-collapse: collapse;
+margin: 8px 0 36px;
+font-size: 15px;
+}
+.gap-table th {
+text-align: left;
+padding: 10px 14px;
+background: var(--light);
+color: var(--dark);
+font-weight: 700;
+font-size: 12px;
+text-transform: uppercase;
+letter-spacing: 0.06em;
+border-bottom: 2px solid var(--border);
+}
+.gap-table td {
+padding: 14px;
+border-bottom: 1px solid var(--border);
+vertical-align: top;
+color: var(--mid);
+line-height: 1.55;
+}
+.gap-table td.num-cell { color: var(--dark); font-weight: 600; white-space: nowrap; }
+
+/* GitHub / demo teaser section */
+.github-section {
+background: var(--light);
+border: 1px solid var(--border);
+border-radius: 14px;
+padding: 32px 32px;
+margin: 40px 0;
+}
+.github-section h3 { font-size: 18px; font-weight: 800; color: var(--dark); margin: 0 0 10px; }
+.github-section p { font-size: 15px; color: var(--mid); margin: 0 0 20px; }
+.btn-primary {
+background: var(--orange);
+color: white;
+padding: 14px 28px;
+border-radius: 8px;
+font-weight: 700;
+font-size: 0.95rem;
+border: none;
+text-decoration: none;
+display: inline-block;
+cursor: pointer;
+}
+.btn-primary:hover { background: var(--orange-d); }
+.btn-secondary {
+background: transparent;
+color: var(--dark);
+border: 2px solid var(--border);
+padding: 12px 26px;
+border-radius: 8px;
+font-weight: 600;
+font-size: 0.95rem;
+text-decoration: none;
+display: inline-block;
+margin-left: 10px;
+}
+.btn-secondary:hover { border-color: var(--dark); }
+.cta-note { font-size: 0.78rem; color: #999; margin-top: 14px; }
+
+/* Follow the series */
+.followup {
+margin: 48px 0 8px;
+padding-top: 24px;
+border-top: 1px solid var(--border);
+}
+.followup h4 {
+font-size: 12px;
+font-weight: 700;
+text-transform: uppercase;
+letter-spacing: 0.1em;
+color: var(--gray);
+margin: 0 0 10px;
+}
+.followup p { margin: 0; }
+
+/* CTA box */
+.cta-box {
+background: #1A1714;
+border-radius: 14px;
+padding: 40px 36px;
+text-align: center;
+margin-top: 40px;
+}
+.cta-box h3 { font-size: 20px; font-weight: 700; color: white; margin: 0 0 22px; line-height: 1.4; }
+.cta-box p { font-size: 16px; color: #bbb; margin: 0 0 22px; }
+
+/* Footer */
+footer {
+background: var(--dark);
+padding: 28px 48px;
+display: flex;
+align-items: flex-start;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 12px;
+border-top: 1px solid #222;
+}
+.footer-brand { font-size: 0.9rem; font-weight: 700; color: white; margin-bottom: 4px; }
+.footer-copy { font-size: 0.8rem; color: #999; }
+.footer-nav a { font-size: 0.8rem; color: #999; text-decoration: none; margin-left: 16px; }
+.footer-nav a:first-child { margin-left: 0; }
+.footer-nav a:hover { color: white; }
+
+/* Responsive */
+@media (max-width: 900px) {
+.hero { padding: 40px 32px 48px; }
+}
+@media (max-width: 600px) {
+.site-header { padding: 16px 20px; height: auto; }
+.hero { padding: 32px 20px; }
+.article { padding: 36px 16px 60px; }
+.article p { font-size: 17px; }
+.stat-box { padding: 24px 20px; gap: 20px; }
+.github-section { padding: 24px 20px; }
+.btn-secondary { margin-left: 0; margin-top: 10px; }
+footer { padding: 24px 20px; flex-direction: column; }
+.footer-nav { display: flex; flex-direction: column; gap: 6px; }
+.footer-nav a { margin-left: 0; }
+}
+
+/* Red Pen Ledger typography accents */
+h1 { font-family: 'IBM Plex Serif', Georgia, serif; }
+.kicker, .series-label, .label, .tag, .hero-tag, .p-tag, .demo-badge, .as-name, .repo-name { font-family: 'IBM Plex Mono', 'SF Mono', monospace; }
+</style>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "BlogPosting",
+"@id": "https://borisdracka.com/sk/blog/post-24#article",
+"headline": "Otázka, na ktorú nikto neodpovie.",
+"description": "Prečo kontrola, ktorá nájde skutočný problém, nemusí nič zmeniť, keď jej otázka ostane bez odpovede, prečo je mlčanie tiež odpoveď a čo musí obsahovať krok po nájdení, kým platba odíde.",
+"image": "https://borisdracka.com/og/post-24.png",
+"url": "https://borisdracka.com/sk/blog/post-24",
+"datePublished": "2026-12-20T09:00:00+01:00",
+"dateModified": "2026-12-20T09:00:00+01:00",
+"author": { "@type": "Person", "name": "Boris Dračka", "url": "https://borisdracka.com/" },
+"publisher": { "@type": "Person", "name": "Boris Dračka", "url": "https://borisdracka.com/" },
+"inLanguage": "sk",
+"articleSection": "Finance",
+"position": 24,
+"isPartOf": { "@type": "CreativeWorkSeries", "@id": "https://borisdracka.com/sk/blog#series", "name": "The CFO & AI Series", "url": "https://borisdracka.com/sk/blog" },
+"mainEntityOfPage": { "@type": "WebPage", "@id": "https://borisdracka.com/sk/blog/post-24" }
+}
+</script>
+<link rel="stylesheet" href="/a11y-targets.css">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+</head>
+<body>
+
+<header class="site-header">
+<a class="logo" href="https://borisdracka.com/sk/">CFO Unfiltered</a>
+<nav>
+<a href="https://borisdracka.com/sk/blog/">Blog</a>
+<a href="https://x.com/BorisDracka" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;"><svg viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor;"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.259 5.63L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>@BorisDracka</a>
+<a href="https://borisdracka.beehiiv.com/subscribe">Odoberať</a>
+<a data-lang href="https://borisdracka.com/blog/post-24">EN</a>/<a data-lang href="https://borisdracka.com/sk/blog/post-24" class="lang-active">SK</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-inner">
+<div class="kicker">Kontroly · Otázky · Rozhodnutia</div>
+<h1>Otázka, na ktorú nikto neodpovie.</h1>
+<p class="hero-subtitle">Príspevok #23 skončil pri človeku, ktorý rozhodne. Tento sa pýta, čo sa stane, keď kontrola svoju otázku položila a nikto neodpovie: koho sa pýta, ako dlho môže čakať a kto rozhodne, keď čas uplynie.</p>
+<div class="hero-meta">Boris Dračka · december 2026 · 6 min čítania</div>
+<span class="series-label">Príspevok #24 z 50 — The CFO & AI Series</span>
+</div>
+</section>
+
+<article class="article">
+
+<p class="disclaimer">Príklady a architektúry v tejto sérii vznikajú ako moje osobné vzdelávacie a nekomerčné experimenty; nejde o ponuku IT alebo poradenských služieb.</p>
+
+<p class="lead">Kontrola urobila svoju prácu. Otázka ostala bez odpovede a práve tam sa o platbe rozhodne.</p>
+
+<p>Prípad nižšie je kompozit. Firma, ľudia, faktúry, sumy aj dátumy sú vymyslené a len ilustratívne. Nepopisujú skutočnú firmu, osobu ani udalosť.</p>
+
+<h2>Dve otázky, žiadna odpoveď, deväť dní do splatnosti</h2>
+
+<div class="stat-box">
+<div class="stat"><div class="num">2</div><div class="label">Otázky po kontrole v ilustratívnom mesiaci</div></div>
+<div class="stat"><div class="num">0</div><div class="label">Odpovedí</div></div>
+<div class="stat"><div class="num">9</div><div class="label">Dní do splatnosti</div></div>
+</div>
+
+<p>V ilustratívnom mesiaci nájde kontrola dve faktúry bez dôkazu dodania, podobne ako tie dve v Príspevku #23: faktúru za webdizajn a faktúru za video. Urobí to, na čo bola postavená. Napíše otázku človeku, ktorý každú z nich objednal, a pošle ju. Potom sa nič nestane. Jeden z nich je preč. Druhý si ju prečíta a nechá na neskôr, lebo odpovedať znamená povedať, či sa práca kolegu naozaj urobila, a to nie je ľahké povedať. O deväť dní príde splatnosť. Nikto nepovedal nie. Platba odíde, lebo tak to chodí, keď ju nič nezastaví.</p>
+
+<table class="gap-table">
+<tr><th>Otázka</th><th>Poslaná komu</th><th>Dní otvorená</th><th>Čo sa stalo</th></tr>
+<tr><td>Webdizajn</td><td>tomu, kto ho objednal</td><td class="num-cell">9</td><td>zaplatená v deň splatnosti</td></tr>
+<tr><td>Video</td><td>tomu, kto ho objednal</td><td class="num-cell">9</td><td>zaplatená v deň splatnosti</td></tr>
+</table>
+
+<p>Obe sa zaplatili a ani jedna platba nebola rozhodnutím. Urobil to dátum splatnosti. Kontrola sa správne opýtala a otázka nezmenila nič.</p>
+
+<div class="obl" role="group" aria-label="Motion graphic">
+<div class="window">
+    <div class="head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="title">open_questions — ilustratívna kompozícia</span><button class="pause" id="obl-pause" type="button" aria-pressed="false">Pozastaviť</button></div>
+
+    <div class="counters">
+      <div class="counter"><div class="n" id="obl-nI">—</div><div class="l">Poslané otázky</div></div>
+      <div class="counter"><div class="n" id="obl-nE">—</div><div class="l">Odpovede</div></div>
+      <div class="counter" id="obl-cF"><div class="n" id="obl-nF">—</div><div class="l">Dní otvorená</div></div>
+    </div>
+
+    <div class="stage" id="obl-stage" role="img" aria-label="Jedna ilustratívna kompozícia. Kontrola pošle dve otázky o faktúrach bez dôkazu dodania, každú človeku, ktorý ich objednal. Uplynie deväť dní bez odpovede a platba odíde v deň splatnosti sama. V poslednej scéne sa pravidlo napíše vopred: termín, kto je ďalší v rade po piatich dňoch a rozhodne človek."></div>
+
+    <div class="caption" aria-live="polite">
+      <div class="scene" id="obl-scene"></div>
+      <div class="line" id="obl-line"></div>
+    </div>
+  </div>
+
+  <div class="legend" aria-hidden="true">
+    <span><i class="sw ok"></i>Napísané pravidlo</span>
+    <span><i class="sw gap"></i>Bez odpovede</span>
+  </div>
+  <p class="note">Ilustratívna kompozícia k Príspevku #24. Firma, ľudia, faktúry a dátumy sú vymyslené a nepopisujú konkrétnu spoločnosť ani udalosť.</p>
+</div>
+<style>
+.obl{
+    --muted: #4E483F; --line: #DCD5C7;
+  --card: #1A1714; --card-head: #111111; --card-line: #2a2a2a;
+  --ink: #dddddd; --ink-dim: #8a8a8a;
+  --accent: #C21F2F; --accent-on-dark: #ff7a7a; --good: #7fd99a;
+  --f-serif: 'IBM Plex Serif', Georgia, serif;
+  --f-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --f-mono: 'IBM Plex Mono', 'SF Mono', monospace;
+}
+.obl .window{ background: var(--card); border-radius: 14px; overflow: hidden; border: 1px solid var(--card-line); }
+.obl .head{ background: var(--card-head); padding: 12px 16px; display: flex; align-items: center; gap: 8px; font: 500 12px var(--f-mono); color: #888; }
+.obl .dot{ width: 9px; height: 9px; border-radius: 50%; background: #444; flex: 0 0 auto; }
+.obl .head .title{ min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.obl .pause{ margin-left: auto; background: none; border: 1px solid #333; color: #999; font: 600 10px var(--f-mono); letter-spacing: .04em; text-transform: uppercase; padding: 5px 10px; border-radius: 5px; cursor: pointer; }
+.obl .pause:hover{ color: #fff; border-color: #555; }
+.obl .pause:focus-visible{ outline: 2px solid var(--accent-on-dark); outline-offset: 2px; }
+.obl .counters{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-bottom: 1px solid var(--card-line); }
+.obl .counter{ padding: 14px 16px; border-right: 1px solid var(--card-line); min-width: 0; }
+.obl .counter:last-child{ border-right: 0; }
+.obl .counter .n{ font: 700 24px/1 var(--f-mono); color: #fff; font-variant-numeric: tabular-nums; transition: color .3s; white-space: nowrap; }
+.obl .counter .l{ font-size: 11.5px; color: var(--ink-dim); margin-top: 7px; line-height: 1.35; }
+.obl .counter.good .n{ color: var(--good); }
+.obl .counter.bad .n{ color: var(--accent-on-dark); }
+.obl .caption{ border-top: 1px solid var(--card-line); padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; min-height: 86px; }
+.obl .scene{ font: 600 11px var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--accent-on-dark); }
+.obl .line{ font-size: 15px; line-height: 1.5; color: var(--ink); text-wrap: pretty; }
+.obl .legend{ display: flex; flex-wrap: wrap; gap: 6px 16px; font: 500 12px var(--f-mono); color: var(--muted); }
+.obl .legend span{ display: inline-flex; align-items: center; gap: 7px; }
+.obl .sw{ width: 12px; height: 12px; border-radius: 3px; flex: 0 0 auto; border: 1.5px solid; }
+.obl .note{ font-size: 12.5px; line-height: 1.5; color: var(--muted); border-left: 3px solid var(--line); padding: 2px 0 2px 12px; }
+.obl{display:flex;flex-direction:column;gap:14px;margin:8px 0 36px;font-family:var(--f-sans)}
+
+.obl .stage{ position: relative; height: 196px; margin: 8px 16px 6px; }
+.obl .st{ position: absolute; top: 58px; height: 52px; width: 16.5%; border-radius: 6px; border: 1.5px solid #444; background: rgba(255,255,255,.04); display: flex; align-items: center; justify-content: center; text-align: center; font: 600 11px/1.15 var(--f-mono); color: #bbb; transition: border-color .35s, background .35s, color .35s; }
+.obl .st.done{ border-color: rgba(127,217,154,.75); background: rgba(127,217,154,.14); color: #d7f5e0; }
+.obl .st.wait{ border-color: rgba(255,122,122,.9); background: rgba(194,31,47,.28); color: #ffd0d0; }
+.obl .st.skip{ border-style: dashed; color: #777; }
+.obl .arrow{ position: absolute; top: 84px; height: 0; border-top: 1.5px solid #444; }
+.obl .tok{ position: absolute; top: 14px; width: 34px; height: 24px; margin-left: -17px; border-radius: 4px; background: #f4efe3; color: #1A1714; font: 700 11px/24px var(--f-mono); text-align: center; transition: left .8s ease-in-out, background .3s; }
+.obl .tok.bad{ background: #ff9a9a; }
+.obl .tag{ position: absolute; font: 600 10px/1.2 var(--f-mono); color: var(--ink-dim); text-align: center; opacity: 0; transition: opacity .35s; white-space: nowrap; }
+.obl .tag.in{ opacity: 1; }
+.obl .tag.red{ color: var(--accent-on-dark); }
+.obl .chip{ position: absolute; font: 600 10px/18px var(--f-mono); color: var(--good); border: 1px solid rgba(127,217,154,.6); border-radius: 9px; padding: 0 8px; white-space: nowrap; opacity: 0; transition: opacity .35s; }
+.obl .chip.in{ opacity: 1; }
+.obl .sw.ok{ background: rgba(90,180,120,.35); border-color: #4a9a66; }
+.obl .sw.gap{ background: rgba(194,31,47,.3); border-color: #c8454f; }
+@media (max-width: 560px){.obl .stage{ margin-inline: 6px; }.obl .counter{ padding: 12px 8px; }.obl .counter .n{ font-size: 17px; }.obl .counter .l{ font-size: 10.5px; }.obl .st{ font-size: 8px; }.obl .tag, .obl .chip{ font-size: 8px; }.obl .chip{ padding: 0 5px; }.obl .tok{ width: 28px; margin-left: -14px; font-size: 9px; }}
+@media (prefers-reduced-motion: reduce){.obl .st, .obl .tag, .obl .chip, .obl .tok{ transition: none !important; }}
+
+.obl .tw{ position: absolute; top: 4px; left: 0; right: 0; display: grid; grid-template-columns: 27% 25% 25% 23%; font: 600 11px/22px var(--f-mono); color: #ccc; }
+.obl .tw > div{ padding: 0 6px; border-bottom: 1px solid #2a2a2a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.obl .tw .h{ color: var(--ink-dim); text-transform: uppercase; letter-spacing: .05em; font-size: 10px; }
+.obl .tw .v{ opacity: 0; transition: opacity .3s, color .3s; }
+.obl .tw .v.in{ opacity: 1; }
+.obl .tw .m.ok{ color: var(--good); }
+.obl .tw .m.no{ color: var(--accent-on-dark); }
+.obl .tw .m.skip{ color: #777; }
+.obl .verdict{ position: absolute; left: 6px; top: 148px; font: 600 11px/1.2 var(--f-mono); opacity: 0; transition: opacity .3s; white-space: nowrap; }
+.obl .verdict.in{ opacity: 1; }
+.obl .verdict.red{ color: var(--accent-on-dark); }
+.obl .verdict.grn{ color: var(--good); }
+.obl .vchip{ position: absolute; left: 6px; top: 170px; font: 600 10px/18px var(--f-mono); color: var(--good); border: 1px solid rgba(127,217,154,.6); border-radius: 9px; padding: 0 8px; opacity: 0; transition: opacity .3s; white-space: nowrap; }
+.obl .vchip.in{ opacity: 1; }
+@media (max-width: 560px){.obl .tw{ font-size: 8.5px; line-height: 20px; }.obl .tw .h{ font-size: 8px; }.obl .tw > div{ padding: 0 3px; }.obl .verdict{ font-size: 8.5px; top: 134px; }.obl .vchip{ font-size: 8px; top: 156px; }}
+@media (prefers-reduced-motion: reduce){.obl .tw .v, .obl .verdict, .obl .vchip{ transition: none !important; }}
+.obl .stage{ height: 236px; }
+.obl .verdict{ top: 170px; }
+.obl .vchip{ top: 198px; }
+@media (max-width: 560px){.obl .stage{ height: 214px; }.obl .verdict{ top: 152px; }.obl .vchip{ top: 178px; }}
+</style>
+<script>
+(function () {
+  var stage = document.getElementById('obl-stage');
+  var nI = document.getElementById('obl-nI'), nE = document.getElementById('obl-nE'), nF = document.getElementById('obl-nF');
+  var cF = document.getElementById('obl-cF');
+  var sceneEl = document.getElementById('obl-scene'), lineEl = document.getElementById('obl-line'), pauseBtn = document.getElementById('obl-pause');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var T = {"head": ["Otázka", "Poslaná komu", "Dní otvorená", "Výsledok"], "rows": ["Webdizajn", "Video"], "sent": "objednávateľ", "d": "d", "paid": "zaplatí sa samo", "rule": "deň 5: ďalší v rade", "decide": "rozhodne človek", "asked": "2 otázky, každá s menom", "silent": "9 dní bez odpovede: rozhodne splatnosť", "written": "Pravidlo je napísané skôr, než sa otázka pošle", "chip": "Rozhodne človek", "scenes": [["1 · Kontrola sa pýta", "Našla dve faktúry bez dôkazu dodania a pošle každú otázku človeku, ktorý ich objednal."], ["2 · Čas beží", "Nikto neodpovie. Bez pravidla pre mlčanie platba odíde v deň splatnosti a nikto o nej nerozhodol."], ["3 · Pravidlo pre mlčanie", "Termín, kto je ďalší v rade a čo sa stane po uplynutí času, sa napíše vopred. Rozhodne človek."]], "pause": "Pozastaviť", "play": "Spustiť"};
+  var tw = document.createElement('div'); tw.className = 'tw'; stage.appendChild(tw);
+  var C = [[], [], [], []], all = [];
+  T.head.forEach(function (h) { var d = document.createElement('div'); d.className = 'h'; d.textContent = h; tw.appendChild(d); });
+  T.rows.forEach(function (r) {
+    for (var c = 0; c < 4; c++) { var d = document.createElement('div'); d.className = 'v' + (c === 3 ? ' m' : ''); d.textContent = c === 0 ? r : ''; tw.appendChild(d); C[c].push(d); all.push(d); }
+  });
+  var vd = document.createElement('div'); vd.className = 'verdict'; stage.appendChild(vd);
+  var chip = document.createElement('div'); chip.className = 'vchip'; chip.textContent = T.chip; stage.appendChild(chip);
+  var timers = [];
+  function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
+  function cancel() { timers.forEach(clearTimeout); timers = []; }
+  function show(e) { e.classList.add('in'); }
+  function put(c, i, txt, cls) { C[c][i].textContent = txt; C[c][i].className = 'v' + (c === 3 ? ' m' : '') + ' in ' + (cls || ''); }
+  function reset() { all.forEach(function (e, k) { e.className = 'v' + (k % 4 === 3 ? ' m' : ''); if (k % 4 !== 0) e.textContent = ''; }); vd.className = 'verdict'; chip.className = 'vchip'; cF.classList.remove('good'); nI.textContent = '0'; nE.textContent = '0'; nF.textContent = '0'; }
+  function setScene(i) { sceneEl.textContent = T.scenes[i][0]; lineEl.textContent = T.scenes[i][1]; }
+  function say(t, cls) { vd.textContent = t; vd.className = 'verdict in ' + cls; }
+  function names() { C[0].forEach(show); }
+  function sent(txt) { C[1].forEach(function (e, i) { put(1, i, txt, ''); }); }
+  function sceneOne() {
+    cancel(); reset(); setScene(0);
+    C[0].forEach(function (e, i) { later(function () { show(e); }, 300 + i * 200); });
+    later(function () { nI.textContent = '2'; }, 800);
+    C[1].forEach(function (e, i) { later(function () { put(1, i, T.sent, ''); }, 1300 + i * 250); });
+    later(function () { say(T.asked, 'grn'); }, 2400);
+  }
+  function sceneTwo() {
+    cancel(); reset(); setScene(1); names(); sent(T.sent); nI.textContent = '2';
+    for (var d = 1; d <= 9; d++) (function (d) {
+      later(function () { nF.textContent = String(d); C[2].forEach(function (e, i) { put(2, i, d + ' ' + T.d, d > 5 ? 'no' : ''); }); }, 300 + d * 330);
+    })(d);
+    later(function () { C[3].forEach(function (e, i) { put(3, i, T.paid, 'no'); }); say(T.silent, 'red'); }, 3500);
+  }
+  function sceneThree() {
+    cancel(); reset(); setScene(2); names(); nI.textContent = '2'; nF.textContent = '5';
+    C[1].forEach(function (e, i) { put(1, i, T.sent, ''); });
+    C[2].forEach(function (e, i) { later(function () { put(2, i, T.rule, 'ok'); }, 400 + i * 250); });
+    C[3].forEach(function (e, i) { later(function () { put(3, i, T.decide, 'ok'); }, 1400 + i * 250); });
+    later(function () { say(T.written, 'grn'); }, 2400);
+    later(function () { show(chip); }, 3200);
+  }
+  function finalState() { cancel(); reset(); setScene(2); names(); nI.textContent = '2'; nF.textContent = '5'; C[1].forEach(function (e, i) { put(1, i, T.sent, ''); }); C[2].forEach(function (e, i) { put(2, i, T.rule, 'ok'); }); C[3].forEach(function (e, i) { put(3, i, T.decide, 'ok'); }); say(T.written, 'grn'); show(chip); }
+  var idx = 0, running = true, timer = null;
+  var steps = [[sceneOne, 4000], [sceneTwo, 5200], [sceneThree, 6000]];
+  function run() { steps[idx][0](); if (!running) return; timer = setTimeout(function () { idx = (idx + 1) % steps.length; run(); }, steps[idx][1]); }
+  if (reduce) { finalState(); pauseBtn.hidden = true; }
+  else {
+    run();
+    pauseBtn.addEventListener('click', function () {
+      running = !running; pauseBtn.textContent = running ? T.pause : T.play; pauseBtn.setAttribute('aria-pressed', String(!running));
+      if (running) { idx = (idx + 1) % steps.length; run(); } else { clearTimeout(timer); cancel(); }
+    });
+  }
+})();
+</script>
+
+<h2>Otázka musí ísť niekam a s termínom</h2>
+
+<p>Kontrola sa vie len opýtať. Čo odpoveď znamená (zaplatiť, zadržať, vrátiť časť) je rozhodnutie a rozhodnutia patria niekomu, koho sa dá spýtať. Ak otázka nemá pomenovaného príjemcu, termín ani určené, čo sa stane pri mlčaní, odpovie na ňu dátum splatnosti.</p>
+
+<h2>Mlčanie je tiež odpoveď</h2>
+
+<p>Keď čas uplynie bez odpovede, niečo sa stane. Buď platba odíde, alebo čaká. Ktorá z tých dvoch možností to bude, treba napísať skôr, než sa otázka pošle, nie zistiť potom. Ani jedna nie je automaticky správna: platba pri mlčaní môže zaplatiť niečo, čo nikdy neprišlo, a zadržanie pri mlčaní môže zdržať dodávateľa, ktorý urobil všetko správne. Táto výmena je obchodné rozhodnutie a patrí ľuďom, ktorí za to zodpovedajú, nie kontrole.</p>
+
+<table class="gap-table">
+<tr><th>Ako to vyzerá</th><th>Ako to naozaj je</th></tr>
+<tr>
+<td>Otázka bola poslaná</td>
+<td>Nikto nepotvrdil, že ju prečítal</td>
+</tr>
+<tr>
+<td>Nik nenamietal</td>
+<td>Mlčanie sa mohlo počítať ako áno</td>
+</tr>
+<tr>
+<td>Čaká na schválenie</td>
+<td>Nie je jasné, kto schvaľuje</td>
+</tr>
+<tr>
+<td>Kontrola to označila</td>
+<td>Označiť neznamená rozhodnúť</td>
+</tr>
+</table>
+
+<h2>Rovnaký vzorec ako v predchádzajúcich príspevkoch</h2>
+
+<p>Príspevok #8 bol o upozornení, ktoré ľudia prestanú čítať. Tu je upozornenie správne a otázka aj tak ostane bez odpovede, čo skončí na rovnakom mieste. Príspevok #18 sa pýtal, kto vlastní odovzdanie medzi nástrojmi; tu je odovzdanie hotové a otázka leží u jedného človeka. Príspevky #22 a #23 dali každej otázke meno a dátum a tento sa pýta, čo sa stane, keď dátum uplynie. Platí aj Príspevok #7: kontrola, ktorá nájde skutočný problém a potom ho nechá utíchnuť, stojí rovnakú dôveru ako zlé číslo.</p>
+
+<p>Nie som právnik ani audítor. Kto smie schváliť platbu a čo znamená mlčanie podľa vašich zmlúv a vnútorných pravidiel, je otázka pre ľudí, ktorí za to zodpovedajú, a pre vášho právnika, nie pre tento príspevok.</p>
+
+<h2>Čo musí obsahovať krok po nájdení</h2>
+
+<table class="gap-table">
+<tr><th>Prvok</th><th>Prečo na ňom záleží</th></tr>
+<tr><td>Kto dostane otázku: meno, nie oddelenie</td><td>Oddelenie neodpovie</td></tr>
+<tr><td>Termín počítaný odo dňa, keď sa otázka pošle</td><td>Bez neho je termínom dátum splatnosti</td></tr>
+<tr><td>Čo sa stane po uplynutí času, napísané skôr, než sa otázka pošle: platba čaká alebo odíde</td><td>Inak rozhodne mlčanie</td></tr>
+<tr><td>Kto je ďalší v rade a po koľkých dňoch</td><td>Otázka sa nezastaví pri jednom človeku na dovolenke</td></tr>
+<tr><td>Kto zodpovedá za konečné rozhodnutie</td><td>Je koho sa spýtať, prečo</td></tr>
+<tr><td>Záznam: otázka, odpoveď, dátum</td><td>Ďalší mesiac začína od faktov, nie od pamäti</td></tr>
+<tr><td>Čiastkové rozhodnutia: zaplatiť potvrdené, zvyšok zadržať</td><td>Inak je to všetko alebo nič</td></tr>
+<tr><td>Rozhodne človek a kontrola sama nič nezablokuje ani nezruší</td><td>Zodpovednosť ostáva u niekoho, koho sa dá spýtať</td></tr>
+</table>
+
+<div class="pullquote">
+<p>Otázka bez termínu je rozhodnutie, ktoré urobil dátum splatnosti.</p>
+</div>
+
+<h2>Test, ktorý môžete spraviť tento týždeň</h2>
+
+<p>Vezmite posledné tri otázky, ktoré poslala kontrola alebo kolega z financií. Pri každej si zapíšte, komu išla, kedy odpovedal a čo sa stalo, keď neodpovedal. Počet bez odpovede je vaše číslo.</p>
+
+<p>Ani za týmto príspevkom nie je skript. Je to meno, počet dní a veta o mlčaní a všetko tri sa oplatí mať skôr, než príde na rad nejaký nástroj.</p>
+
+<div class="followup">
+<h4>Sledujte sériu</h4>
+<p>Príspevok #25 urobí krok späť od kontrol: čo majú všetky spoločné a kde je lepšie prestať pridávať ďalšiu.</p>
+</div>
+
+<div class="cta-box">
+<h3>Keď dnes kontrola položí otázku, ako zistíte, či niekto odpovedal?</h3>
+<a class="btn-primary" href="https://borisdracka.beehiiv.com/subscribe">Odoberať zadarmo</a>
+<div class="cta-note">Žiadny spam. Jeden príspevok týždenne. Odhlásenie kedykoľvek.</div>
+</div>
+
+</article>
+
+<footer>
+<div>
+<div class="footer-brand">CFO Unfiltered</div>
+<div class="footer-copy">© 2026 Boris Dračka · borisdracka.com · <a href="/privacy">Ochrana súkromia</a></div>
+</div>
+<div class="footer-nav">
+<a href="https://borisdracka.com/sk/">Domov</a>
+<a href="https://borisdracka.com/sk/blog/">Blog</a>
+<a href="https://borisdracka.com/blog/post-24">English version</a>
+<a href="https://x.com/BorisDracka" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;"><svg viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor;"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.259 5.63L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>@BorisDracka</a>
+<a href="https://borisdracka.beehiiv.com/subscribe">Odoberať</a>
+</div>
+</footer>
+
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "706cc547dcb04dcb918e771efc65a0bb"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>
